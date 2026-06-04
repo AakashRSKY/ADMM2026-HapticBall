@@ -86,3 +86,5 @@ Provides:
 Receives:
 
 * Released air during deflation
+
+![Black Box Model](Diagrams/BlackBoxModel.svg)
