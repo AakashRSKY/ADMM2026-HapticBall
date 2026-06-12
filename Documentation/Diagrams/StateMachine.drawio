@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="L9OsSZufwoudk_yRbNF6">
-    <mxGraphModel dx="1917" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="920" dy="528" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -106,7 +106,7 @@
         <mxCell id="j6Jf7JZBQ5yygFBkDmGW-1" parent="4q801kjrifirJ8IkTVFm-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Generate audio haptics" vertex="1">
           <mxGeometry height="30" width="300" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="4q801kjrifirJ8IkTVFm-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Inflation complete" vertex="1">
+        <mxCell id="4q801kjrifirJ8IkTVFm-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Locking Mechanism Engaged" vertex="1">
           <mxGeometry height="30" width="110" x="410" y="680" as="geometry" />
         </mxCell>
         <mxCell id="4q801kjrifirJ8IkTVFm-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="TAP_EVENT&amp;nbsp;&lt;div&gt;Confirmation&lt;/div&gt;&lt;div&gt;Vibration&lt;/div&gt;" vertex="1">
@@ -137,10 +137,10 @@
           <mxGeometry height="30" width="190" y="90" as="geometry" />
         </mxCell>
         <mxCell id="4q801kjrifirJ8IkTVFm-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="IDLE" vertex="1">
-          <mxGeometry height="60" width="160" x="225" y="1280" as="geometry" />
+          <mxGeometry height="60" width="160" x="225" y="1310" as="geometry" />
         </mxCell>
-        <mxCell id="4q801kjrifirJ8IkTVFm-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Deflation complete" vertex="1">
-          <mxGeometry height="30" width="110" x="310" y="1240" as="geometry" />
+        <mxCell id="4q801kjrifirJ8IkTVFm-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Locking Mechanism Released" vertex="1">
+          <mxGeometry height="30" width="110" x="310" y="1260" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
