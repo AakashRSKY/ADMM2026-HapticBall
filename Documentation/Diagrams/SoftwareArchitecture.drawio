@@ -1,6 +1,6 @@
-<mxfile host="app.diagrams.net">
+<mxfile host="Electron">
   <diagram name="Page-1" id="L9OsSZufwoudk_yRbNF6">
-    <mxGraphModel dx="1289" dy="1296" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1095" dy="629" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -13,8 +13,8 @@
         <mxCell id="UWc3zwIyEZiViqYvZDN2-34" edge="1" parent="1" source="UWc3zwIyEZiViqYvZDN2-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;dashPattern=8 8;" target="UWc3zwIyEZiViqYvZDN2-29">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UWc3zwIyEZiViqYvZDN2-19" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="ESP32" vertex="1">
-          <mxGeometry height="210" width="300" x="250" y="530" as="geometry" />
+        <mxCell id="UWc3zwIyEZiViqYvZDN2-19" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="ESP32-S3" vertex="1">
+          <mxGeometry height="240" width="300" x="250" y="530" as="geometry" />
         </mxCell>
         <mxCell id="UWc3zwIyEZiViqYvZDN2-20" parent="UWc3zwIyEZiViqYvZDN2-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="BLEHandler" vertex="1">
           <mxGeometry height="30" width="300" y="30" as="geometry" />
@@ -22,34 +22,37 @@
         <mxCell id="UWc3zwIyEZiViqYvZDN2-21" parent="UWc3zwIyEZiViqYvZDN2-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="MainController" vertex="1">
           <mxGeometry height="30" width="300" y="60" as="geometry" />
         </mxCell>
-        <mxCell id="SMzimAC0aQH6EJPCL6Bo-14" parent="UWc3zwIyEZiViqYvZDN2-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="PumpController" vertex="1">
+        <mxCell id="SMzimAC0aQH6EJPCL6Bo-14" parent="UWc3zwIyEZiViqYvZDN2-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="ForceFeedbackController" vertex="1">
           <mxGeometry height="30" width="300" y="90" as="geometry" />
         </mxCell>
-        <mxCell id="SMzimAC0aQH6EJPCL6Bo-13" parent="UWc3zwIyEZiViqYvZDN2-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="ValveController" vertex="1">
+        <mxCell id="SMzimAC0aQH6EJPCL6Bo-13" parent="UWc3zwIyEZiViqYvZDN2-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="ServoController" vertex="1">
           <mxGeometry height="30" width="300" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="SMzimAC0aQH6EJPCL6Bo-12" parent="UWc3zwIyEZiViqYvZDN2-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="VibrationController" vertex="1">
+        <mxCell id="SMzimAC0aQH6EJPCL6Bo-12" parent="UWc3zwIyEZiViqYvZDN2-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="HapticController" vertex="1">
           <mxGeometry height="30" width="300" y="150" as="geometry" />
         </mxCell>
-        <mxCell id="SMzimAC0aQH6EJPCL6Bo-11" parent="UWc3zwIyEZiViqYvZDN2-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="BatteryMonitor" vertex="1">
+        <mxCell id="dzWkhnGAxla0oZ7kRqer-1" parent="UWc3zwIyEZiViqYvZDN2-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="AudioHapticController" vertex="1">
           <mxGeometry height="30" width="300" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="SMzimAC0aQH6EJPCL6Bo-11" parent="UWc3zwIyEZiViqYvZDN2-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="BatteryMonitor" vertex="1">
+          <mxGeometry height="30" width="300" y="210" as="geometry" />
         </mxCell>
         <mxCell id="UWc3zwIyEZiViqYvZDN2-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="BLE" vertex="1">
           <mxGeometry height="30" width="90" x="390" y="490" as="geometry" />
         </mxCell>
         <mxCell id="UWc3zwIyEZiViqYvZDN2-29" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="HARDWARE" vertex="1">
-          <mxGeometry height="150" width="300" x="250" y="800" as="geometry" />
+          <mxGeometry height="150" width="300" x="250" y="830" as="geometry" />
         </mxCell>
-        <mxCell id="UWc3zwIyEZiViqYvZDN2-30" parent="UWc3zwIyEZiViqYvZDN2-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Pump" vertex="1">
+        <mxCell id="UWc3zwIyEZiViqYvZDN2-30" parent="UWc3zwIyEZiViqYvZDN2-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Servo Motor" vertex="1">
           <mxGeometry height="30" width="300" y="30" as="geometry" />
         </mxCell>
-        <mxCell id="UWc3zwIyEZiViqYvZDN2-31" parent="UWc3zwIyEZiViqYvZDN2-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Valve" vertex="1">
+        <mxCell id="UWc3zwIyEZiViqYvZDN2-31" parent="UWc3zwIyEZiViqYvZDN2-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Tendon\String Mechanism" vertex="1">
           <mxGeometry height="30" width="300" y="60" as="geometry" />
         </mxCell>
-        <mxCell id="SMzimAC0aQH6EJPCL6Bo-16" parent="UWc3zwIyEZiViqYvZDN2-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Vibration Motor" vertex="1">
+        <mxCell id="SMzimAC0aQH6EJPCL6Bo-16" parent="UWc3zwIyEZiViqYvZDN2-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="DRV2605L Driver" vertex="1">
           <mxGeometry height="30" width="300" y="90" as="geometry" />
         </mxCell>
-        <mxCell id="SMzimAC0aQH6EJPCL6Bo-15" parent="UWc3zwIyEZiViqYvZDN2-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Membrane" vertex="1">
+        <mxCell id="SMzimAC0aQH6EJPCL6Bo-15" parent="UWc3zwIyEZiViqYvZDN2-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="LRA Actuators" vertex="1">
           <mxGeometry height="30" width="300" y="120" as="geometry" />
         </mxCell>
         <mxCell id="4q801kjrifirJ8IkTVFm-6" edge="1" parent="1" source="4q801kjrifirJ8IkTVFm-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;dashPattern=8 8;" target="UWc3zwIyEZiViqYvZDN2-19">
