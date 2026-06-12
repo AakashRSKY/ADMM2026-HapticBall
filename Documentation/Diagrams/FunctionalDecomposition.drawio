@@ -1,6 +1,6 @@
-<mxfile host="app.diagrams.net">
+<mxfile host="Electron">
   <diagram name="Page-1" id="jGrch_n5W9H9m7pg0BB0">
-    <mxGraphModel dx="626" dy="630" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="513" dy="445" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -57,16 +57,19 @@
         <mxCell id="vjeTDw3ho65ZVLRki7ow-41" edge="1" parent="1" source="vjeTDw3ho65ZVLRki7ow-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="vjeTDw3ho65ZVLRki7ow-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="vjeTDw3ho65ZVLRki7ow-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Generate pneumatic feedback" vertex="1">
+        <mxCell id="bD-AZ16WjLaf58cAu8OE-2" edge="1" parent="1" source="vjeTDw3ho65ZVLRki7ow-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="bD-AZ16WjLaf58cAu8OE-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vjeTDw3ho65ZVLRki7ow-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Generate force feedback" vertex="1">
           <mxGeometry height="30" width="130" x="310" y="420" as="geometry" />
         </mxCell>
-        <mxCell id="vjeTDw3ho65ZVLRki7ow-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Control pump" vertex="1">
+        <mxCell id="vjeTDw3ho65ZVLRki7ow-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Control servo" vertex="1">
           <mxGeometry height="30" width="170" x="570" y="380" as="geometry" />
         </mxCell>
-        <mxCell id="vjeTDw3ho65ZVLRki7ow-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Inflate membrane" vertex="1">
+        <mxCell id="vjeTDw3ho65ZVLRki7ow-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Engage locking mechanism" vertex="1">
           <mxGeometry height="30" width="170" x="570" y="420" as="geometry" />
         </mxCell>
-        <mxCell id="vjeTDw3ho65ZVLRki7ow-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Deflet membrane&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="vjeTDw3ho65ZVLRki7ow-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Maintain resistance&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="170" x="570" y="460" as="geometry" />
         </mxCell>
         <mxCell id="vjeTDw3ho65ZVLRki7ow-36" edge="1" parent="1" source="vjeTDw3ho65ZVLRki7ow-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="vjeTDw3ho65ZVLRki7ow-14">
@@ -131,6 +134,9 @@
         </mxCell>
         <mxCell id="vjeTDw3ho65ZVLRki7ow-43" edge="1" parent="1" source="vjeTDw3ho65ZVLRki7ow-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.014;entryY=0.478;entryDx=0;entryDy=0;entryPerimeter=0;curved=1;" target="vjeTDw3ho65ZVLRki7ow-19">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bD-AZ16WjLaf58cAu8OE-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Release resistance&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="170" x="570" y="490" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
