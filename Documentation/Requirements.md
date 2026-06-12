@@ -10,37 +10,45 @@ The system shall detect when a user grabs a virtual audio sphere within the mixe
 
 The system shall allow the user to move a virtual audio sphere while it is being held.
 
-### FR-03 Pneumatic Feedback Activation
+### FR-03 Force Feedback Activation
 
-The system shall inflate the palm membrane when a virtual audio sphere is grabbed.
+The system shall activate the force-feedback mechanism when a virtual audio sphere is grabbed.
 
-### FR-04 Pneumatic Feedback Maintenance
+### FR-04 Force Feedback Maintenance
 
-The system shall maintain inflation while the object remains held.
+The system shall maintain force-feedback resistance while the object remains held.
 
-### FR-05 Pneumatic Feedback Release
+### FR-05 Force Feedback Release
 
-The system shall deflate the membrane when the object is released.
+The system shall release the force-feedback mechanism when the object is released.
 
 ### FR-06 Vibrotactile Feedback
 
 The system shall generate vibration feedback for interaction events.
 
-### FR-07 Tap Interaction
+### FR-07 Audio-Based Haptic Feedback
 
-The system shall detect tap interactions on the membrane and transmit them to the mixed reality application.
+The system shall generate vibrotactile feedback based on audio characteristics from the environment.
 
-### FR-08 Wireless Communication
+### FR-08 Tap Interaction
 
-The system shall communicate wirelessly between the ESP32 and the mixed reality application using Bluetooth Low Energy (BLE).
+The system shall detect tap interactions and transmit them to the mixed reality application.
 
-### FR-09 Power Supply
+### FR-09 Wireless Communication
+
+The system shall communicate wirelessly between the ESP32-S3 and the mixed reality application using Bluetooth Low Energy (BLE).
+
+### FR-10 Power Supply
 
 The system shall operate from a portable battery.
 
-### FR-10 Real-Time Operation
+### FR-11 Real-Time Operation
 
-The system shall provide haptic feedback during interaction with minimal noticeable delay.
+The system shall provide haptic and force-feedback responses with minimal noticeable delay.
+
+### FR-12 Servo Control
+
+The system shall control a servo-based locking mechanism used to generate force-feedback resistance.
 
 ---
 
@@ -56,11 +64,11 @@ The device shall be wearable on one hand.
 
 ### NFR-03 Safety
 
-The pneumatic system shall operate within safe pressure limits.
+The force-feedback mechanism shall not apply forces that could cause discomfort or injury to the user.
 
 ### NFR-04 Comfort
 
-The glove shall allow natural hand movement.
+The glove shall allow natural hand movement when force feedback is inactive.
 
 ### NFR-05 Reliability
 
@@ -74,6 +82,10 @@ The system shall not require wired communication during operation.
 
 The system architecture shall allow future hardware and software modifications.
 
+### NFR-08 Mechanical Durability
+
+The tendon routing, locking mechanism, and finger attachment system shall withstand repeated interaction cycles.
+
 ---
 
 ## System Inputs
@@ -82,6 +94,7 @@ The system architecture shall allow future hardware and software modifications.
 * Grab action
 * Release action
 * Tap action
+* Audio information
 * Battery energy
 * BLE commands
 
@@ -89,8 +102,9 @@ The system architecture shall allow future hardware and software modifications.
 
 ## System Outputs
 
-* Inflatable membrane feedback
+* Force-feedback resistance
 * Vibrotactile feedback
+* Audio-based haptic feedback
 * Virtual object manipulation
 * Status information
 
@@ -99,9 +113,10 @@ The system architecture shall allow future hardware and software modifications.
 ## Success Criteria
 
 1. User can grab a virtual audio sphere.
-2. Membrane inflates during grab.
-3. Membrane deflates after release.
-4. Vibration feedback is generated successfully.
-5. BLE communication remains stable.
-6. System operates within budget.
-7. Demonstration can be completed successfully using Meta Quest 3.
+2. Force-feedback resistance activates during object grasping.
+3. Force-feedback resistance releases after object release.
+4. Vibrotactile feedback is generated successfully.
+5. Audio-based haptic feedback is generated successfully.
+6. BLE communication remains stable.
+7. System operates within budget.
+8. Demonstration can be completed successfully using Meta Quest 3.
