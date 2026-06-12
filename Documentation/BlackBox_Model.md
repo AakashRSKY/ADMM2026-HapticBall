@@ -6,7 +6,7 @@ Haptic Ball Device
 
 ## Purpose
 
-Provide tangible interaction with virtual audio objects in a mixed reality environment.
+Provide tangible interaction with virtual audio objects in a mixed reality environment through force-feedback resistance and vibrotactile feedback.
 
 ---
 
@@ -23,10 +23,7 @@ Provide tangible interaction with virtual audio objects in a mixed reality envir
 * Tap command
 * BLE commands from Unity
 * User hand motion
-
-### Material
-
-* Ambient air for pneumatic inflation
+* Audio information
 
 ---
 
@@ -40,13 +37,9 @@ Provide tangible interaction with virtual audio objects in a mixed reality envir
 
 ### Energy
 
+* Force-feedback resistance
 * Vibrotactile feedback
-* Pneumatic feedback
-
-### Material
-
-* Air flow into membrane
-* Air release during deflation
+* Audio-related haptic feedback
 
 ---
 
@@ -63,7 +56,8 @@ Provides:
 
 Receives:
 
-* Haptic feedback
+* Force-feedback resistance
+* Vibrotactile feedback
 
 ### Meta Quest 3 / Unity Application
 
@@ -71,6 +65,7 @@ Provides:
 
 * Interaction commands
 * Object state information
+* Audio information
 
 Receives:
 
@@ -81,10 +76,10 @@ Receives:
 
 Provides:
 
-* Ambient air
+* Audio content
 
 Receives:
 
-* Released air during deflation
+* No direct interaction
 
 ![Black Box Model](Diagrams/BlackBoxModel.svg)

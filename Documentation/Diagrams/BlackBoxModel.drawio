@@ -1,6 +1,6 @@
-<mxfile host="app.diagrams.net">
+<mxfile host="Electron">
   <diagram name="Page-1" id="1EK8qioLM-xTnKmeSx9D">
-    <mxGraphModel dx="438" dy="441" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="349" dy="310" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -82,7 +82,7 @@
         <mxCell id="Tn09ek97lMlDQIQNY83G-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Battery Energy&lt;/font&gt;" vertex="1">
           <mxGeometry height="10" width="50" x="240" y="530" as="geometry" />
         </mxCell>
-        <mxCell id="Tn09ek97lMlDQIQNY83G-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Ambient Air&lt;/font&gt;" vertex="1">
+        <mxCell id="Tn09ek97lMlDQIQNY83G-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Audio Information&lt;/font&gt;" vertex="1">
           <mxGeometry height="10" width="50" x="240" y="540" as="geometry" />
         </mxCell>
         <mxCell id="Tn09ek97lMlDQIQNY83G-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Grab Action&lt;/font&gt;" vertex="1">
@@ -100,8 +100,8 @@
         <mxCell id="Tn09ek97lMlDQIQNY83G-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Hand Motion&lt;/font&gt;" vertex="1">
           <mxGeometry height="10" width="50" x="240" y="590" as="geometry" />
         </mxCell>
-        <mxCell id="Tn09ek97lMlDQIQNY83G-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Inflation Feedback&lt;/font&gt;" vertex="1">
-          <mxGeometry height="10" width="60" x="530" y="540" as="geometry" />
+        <mxCell id="Tn09ek97lMlDQIQNY83G-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Force Feedback Resistance&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="80" x="530" y="540" as="geometry" />
         </mxCell>
         <mxCell id="Tn09ek97lMlDQIQNY83G-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Vibration Feedback&lt;/font&gt;" vertex="1">
           <mxGeometry height="10" width="60" x="530" y="550" as="geometry" />
@@ -112,8 +112,8 @@
         <mxCell id="Tn09ek97lMlDQIQNY83G-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Status&amp;nbsp; Information&lt;/font&gt;" vertex="1">
           <mxGeometry height="10" width="60" x="530" y="570" as="geometry" />
         </mxCell>
-        <mxCell id="Tn09ek97lMlDQIQNY83G-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Released Air&lt;/font&gt;" vertex="1">
-          <mxGeometry height="10" width="50" x="530" y="580" as="geometry" />
+        <mxCell id="Tn09ek97lMlDQIQNY83G-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Audio Haptic Feedback&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="70" x="530" y="580" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
