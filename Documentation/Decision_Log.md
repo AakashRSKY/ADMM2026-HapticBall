@@ -24,11 +24,11 @@ Microcontroller
 
 ### Selected Option
 
-ESP32
+ESP32-S3
 
 ### Reason
 
-Integrated BLE communication, sufficient processing capability, and low cost.
+Integrated BLE communication, sufficient processing capability, and support for wireless haptic control.
 
 ---
 
@@ -36,7 +36,7 @@ Integrated BLE communication, sufficient processing capability, and low cost.
 
 ### Topic
 
-Haptic Feedback Method
+Initial Haptic Feedback Concept
 
 ### Selected Option
 
@@ -44,7 +44,11 @@ Pneumatic membrane with vibrotactile actuator.
 
 ### Reason
 
-Provides tangible object sensation and interaction feedback.
+Originally selected to provide a tangible sensation of holding a virtual object through inflation of a membrane in the palm.
+
+### Status
+
+Superseded by Decision 07.
 
 ---
 
@@ -76,8 +80,9 @@ Glove Functions
 * Hold
 * Release
 * Tap
-* Pneumatic feedback
+* Force-feedback resistance
 * Vibrotactile feedback
+* Audio-related haptic feedback
 
 ### Excluded Functions
 
@@ -104,4 +109,82 @@ Bluetooth Low Energy (BLE)
 
 ### Reason
 
-Wireless operation and direct compatibility with ESP32.
+Wireless operation and direct compatibility with ESP32-S3.
+
+---
+
+## Decision 07
+
+### Topic
+
+Physical Feedback Mechanism
+
+### Previous Concept
+
+Pneumatic membrane with air pump and solenoid valve.
+
+### Selected Option
+
+Servo-based tendon/string force-feedback mechanism.
+
+### Reason
+
+The force-feedback mechanism provides a simpler and more compact implementation while maintaining the original objective of simulating the sensation of holding a physical object.
+
+Additional advantages include:
+
+* Reduced mechanical complexity
+* Faster response time
+* Lower power consumption
+* Improved portability
+* Easier integration into a wearable glove
+* More direct control of grasp resistance
+
+### Impact on Project
+
+The overall mixed reality interaction concept remains unchanged.
+
+The following project elements remain unchanged:
+
+* Virtual audio spheres
+* Meta Quest 3 platform
+* Unity application
+* BLE communication
+* Vibrotactile feedback system
+* AR user interface
+
+Only the physical feedback generation method was changed from pneumatic inflation to tendon/string force-feedback resistance.
+
+---
+
+## Decision 08
+
+### Topic
+
+Audio Feedback Strategy
+
+### Selected Option
+
+LRA-based vibrotactile feedback driven through DRV2605L haptic drivers.
+
+### Reason
+
+Allows generation of interaction feedback and music-related haptic feedback while remaining lightweight and wearable.
+
+---
+
+## Decision 09
+
+### Topic
+
+Control Distribution
+
+### Selected Option
+
+Hybrid interaction model.
+
+### Reason
+
+The glove is responsible for object interaction and haptic feedback, while advanced controls such as volume adjustment, equalizer settings, and preset selection are handled through AR interface elements.
+
+This separation reduces glove complexity while maintaining rich functionality.
