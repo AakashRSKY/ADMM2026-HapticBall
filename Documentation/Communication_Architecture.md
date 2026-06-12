@@ -41,3 +41,5 @@
 The communication architecture enables wireless interaction between the Meta Quest 3 mixed reality application and the wearable haptic glove.
 
 Bluetooth Low Energy (BLE) is used to transmit interaction events, force-feedback commands, vibrotactile feedback commands, and device status information between Unity and the ESP32-S3 controller.
+
+![Communication Architecture](Diagrams/CommunicationArchitecture.svg)

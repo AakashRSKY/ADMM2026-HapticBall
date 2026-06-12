@@ -84,3 +84,5 @@ The ESP32-S3 disengages the locking mechanism and restores unrestricted finger m
 11. Unity sends a RELEASE_FORCE command.
 12. The locking mechanism disengages.
 13. The system returns to the IDLE state.
+
+![State Machine](Diagrams/StateMachine.svg)
