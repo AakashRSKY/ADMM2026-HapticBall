@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class HandTrackingManager : MonoBehaviour
+public class AudioSphereSpawner : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
