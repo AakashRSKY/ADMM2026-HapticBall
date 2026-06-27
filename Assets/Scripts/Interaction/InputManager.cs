@@ -29,6 +29,7 @@ public class InputManager : MonoBehaviour
 
     // Update is called once per frame
     private AudioSphereManager currentTarget;
+    [SerializeField] private Transform grabPoint;
 
     private void Update()
     {
@@ -57,6 +58,16 @@ public class InputManager : MonoBehaviour
                 if (Input.GetMouseButtonDown(0))
                 {
                     currentTarget.Select();
+                }
+
+                if (Input.GetKeyDown(KeyCode.G))
+                {
+                    currentTarget.Grab(grabPoint);
+                }
+
+                if (Input.GetKeyDown(KeyCode.R))
+                {
+                    currentTarget.Release();
                 }
             }
         }

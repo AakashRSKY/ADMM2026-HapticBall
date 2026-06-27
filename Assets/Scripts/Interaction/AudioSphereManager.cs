@@ -10,6 +10,7 @@ public class AudioSphereManager : MonoBehaviour
     private MeshRenderer meshRenderer;
 
     private bool isSelected = false;
+    private bool isGrabbed = false;
 
     private void Awake()
     {
@@ -36,5 +37,26 @@ public class AudioSphereManager : MonoBehaviour
     public bool IsSelected()
     {
         return isSelected;
+    }
+
+    public void Grab(Transform grabPoint)
+    {
+        if (!isSelected)
+            return;
+
+        isGrabbed = true;
+
+        transform.SetParent(grabPoint);
+        transform.localPosition = Vector3.zero;
+    }
+
+    public void Release()
+    {
+        if (!isGrabbed)
+            return;
+
+        isGrabbed = false;
+
+        transform.SetParent(null);
     }
 }
