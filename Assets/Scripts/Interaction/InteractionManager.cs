@@ -1,38 +1,35 @@
 using UnityEngine;
 
-/// <summary>
-/// Manages all user interactions with virtual audio spheres,
-/// including selection, grab, hold, release, and tap events.
-/// </summary>
 public class InteractionManager : MonoBehaviour
 {
     public static InteractionManager Instance;
 
-    #region Unity Lifecycle
+    private AudioSphereManager selectedSphere;
 
     private void Awake()
     {
         if (Instance != null && Instance != this)
         {
-            Destroy(this.gameObject);
+            Destroy(gameObject);
             return;
         }
+
         Instance = this;
-        
+
         Debug.Log("InteractionManager initialized.");
     }
 
-    #endregion
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public void SelectSphere(AudioSphereManager sphere)
     {
-        
+        if (selectedSphere == sphere)
+            return;
+
+        selectedSphere = sphere;
+        selectedSphere.Select();
     }
 
-    // Update is called once per frame
-    void Update()
+    public AudioSphereManager GetSelectedSphere()
     {
-        
+        return selectedSphere;
     }
 }

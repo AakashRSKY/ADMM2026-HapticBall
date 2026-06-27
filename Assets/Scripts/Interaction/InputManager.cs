@@ -57,7 +57,7 @@ public class InputManager : MonoBehaviour
 
                 if (Input.GetMouseButtonDown(0))
                 {
-                    currentTarget.Select();
+                    InteractionManager.Instance.SelectSphere(currentTarget);
                 }
 
                 if (Input.GetKeyDown(KeyCode.G))
