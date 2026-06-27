@@ -223,7 +223,6 @@ GameObject:
   - component: {fileID: 735694682}
   - component: {fileID: 735694689}
   - component: {fileID: 735694688}
-  - component: {fileID: 735694687}
   - component: {fileID: 735694686}
   - component: {fileID: 735694685}
   - component: {fileID: 735694684}
@@ -298,18 +297,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54f25aa9a6b32124798d594494e419ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StateMachineManager
---- !u!114 &735694687
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 735694681}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 813a95b1aa8e6d44996635b02cfdc22b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AudioSphereManager
 --- !u!114 &735694688
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -382,6 +369,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 813a95b1aa8e6d44996635b02cfdc22b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioSphereManager
+  idleMaterial: {fileID: 2100000, guid: 9fa1bfd892343db468a57ce12fe522ce, type: 2}
+  targetedMaterial: {fileID: 2100000, guid: 35352422111d4574f820e4d18edcae5e, type: 2}
+  selectedMaterial: {fileID: 2100000, guid: 282260f8227467b41be615bb581e0650, type: 2}
 --- !u!1 &1581482696
 GameObject:
   m_ObjectHideFlags: 0

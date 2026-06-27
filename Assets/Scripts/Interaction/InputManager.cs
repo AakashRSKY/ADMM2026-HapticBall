@@ -1,7 +1,5 @@
 using UnityEngine;
 
-using UnityEngine;
-
 /// <summary>
 /// Converts device-specific input (mouse, keyboard, hand tracking)
 /// into generic interaction events used by the application.
@@ -30,18 +28,36 @@ public class InputManager : MonoBehaviour
     }
 
     // Update is called once per frame
+    private AudioSphereManager currentTarget;
+
     private void Update()
     {
-        Ray ray = Camera.main.ScreenPointToRay(
-            new Vector3(Screen.width / 2f, Screen.height / 2f, 0f));
+        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
 
         RaycastHit hit;
 
+        // Remove previous target
+        if (currentTarget != null)
+        {
+            currentTarget.SetTargeted(false);
+            currentTarget = null;
+        }
+
+        // Check what the ray is hitting
         if (Physics.Raycast(ray, out hit))
         {
-            if (Input.GetMouseButtonDown(0))
+            AudioSphereManager sphere =
+                hit.collider.GetComponent<AudioSphereManager>();
+
+            if (sphere != null)
             {
-                Debug.Log("Selected: " + hit.collider.gameObject.name);
+                currentTarget = sphere;
+                currentTarget.SetTargeted(true);
+
+                if (Input.GetMouseButtonDown(0))
+                {
+                    currentTarget.Select();
+                }
             }
         }
     }
