@@ -17,6 +17,40 @@ public class AudioSphereManager : MonoBehaviour
         meshRenderer.material = idleMaterial;
     }
 
+    private void ChangeState(InteractionState newState)
+    {
+        currentState = newState;
+
+        switch (currentState)
+        {
+            case InteractionState.Idle:
+                meshRenderer.material = idleMaterial;
+                break;
+
+            case InteractionState.Targeted:
+                meshRenderer.material = targetedMaterial;
+                break;
+
+            case InteractionState.Selected:
+                meshRenderer.material = selectedMaterial;
+                break;
+
+            case InteractionState.Grabbed:
+                meshRenderer.material = selectedMaterial;
+                break;
+
+            case InteractionState.ForceFeedback:
+                meshRenderer.material = selectedMaterial;
+                break;
+
+            case InteractionState.Releasing:
+                meshRenderer.material = selectedMaterial;
+                break;
+        }
+
+        Debug.Log($"State changed to {currentState}");
+    }
+
     public void SetTargeted(bool targeted)
     {
         if (currentState == InteractionState.Selected ||
@@ -24,14 +58,16 @@ public class AudioSphereManager : MonoBehaviour
         {
             return;
         }
-        meshRenderer.material = targeted ? targetedMaterial : idleMaterial;
+
+        if (targeted)
+            ChangeState(InteractionState.Targeted);
+        else
+            ChangeState(InteractionState.Idle);
     }
 
     public void Select()
     {
-        currentState = InteractionState.Selected;
-
-        meshRenderer.material = selectedMaterial;
+        ChangeState(InteractionState.Selected);
 
         Debug.Log($"{gameObject.name} selected.");
     }
@@ -47,7 +83,7 @@ public class AudioSphereManager : MonoBehaviour
         if (currentState != InteractionState.Selected)
             return;
 
-        currentState = InteractionState.Grabbed;
+        ChangeState(InteractionState.Grabbed);
 
         transform.SetParent(grabPoint);
         transform.localPosition = Vector3.zero;
@@ -58,7 +94,7 @@ public class AudioSphereManager : MonoBehaviour
         if (currentState != InteractionState.Grabbed)
             return;
 
-        currentState = InteractionState.Selected;
+        ChangeState(InteractionState.Selected);
 
         transform.SetParent(null);
     }
