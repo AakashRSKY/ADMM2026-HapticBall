@@ -9,12 +9,26 @@ public class AudioSphereManager : MonoBehaviour
 
     private MeshRenderer meshRenderer;
 
+    private Transform grabPoint;
+    private float grabSpeed = 6f;
+
     private InteractionState currentState = InteractionState.Idle;
 
     private void Awake()
     {
         meshRenderer = GetComponent<MeshRenderer>();
         meshRenderer.material = idleMaterial;
+    }
+
+    private void Update()
+    {
+        if (currentState == InteractionState.Grabbed && grabPoint != null)
+        {
+            transform.position = Vector3.Lerp(
+                transform.position,
+                grabPoint.position,
+                grabSpeed * Time.deltaTime);
+        }
     }
 
     private void ChangeState(InteractionState newState)
@@ -85,8 +99,7 @@ public class AudioSphereManager : MonoBehaviour
 
         ChangeState(InteractionState.Grabbed);
 
-        transform.SetParent(grabPoint);
-        transform.localPosition = Vector3.zero;
+        this.grabPoint = grabPoint;
     }
 
     public void Release()
@@ -95,6 +108,7 @@ public class AudioSphereManager : MonoBehaviour
             return;
 
         ChangeState(InteractionState.Selected);
+        grabPoint = null;
 
         transform.SetParent(null);
     }
