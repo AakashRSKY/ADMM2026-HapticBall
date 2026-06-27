@@ -8,6 +8,7 @@ public class AudioSphereManager : MonoBehaviour
     [SerializeField] private Material selectedMaterial;
 
     private MeshRenderer meshRenderer;
+    private AudioSphereVisuals visuals;
 
     private Transform grabPoint;
     private float grabSpeed = 6f;
@@ -18,6 +19,7 @@ public class AudioSphereManager : MonoBehaviour
     {
         meshRenderer = GetComponent<MeshRenderer>();
         meshRenderer.material = idleMaterial;
+        visuals = GetComponent<AudioSphereVisuals>();
     }
 
     private void Update()
@@ -35,6 +37,9 @@ public class AudioSphereManager : MonoBehaviour
     {
         currentState = newState;
 
+        // Stop pulsing by default
+        visuals.Pulse(false);
+
         switch (currentState)
         {
             case InteractionState.Idle:
@@ -51,10 +56,12 @@ public class AudioSphereManager : MonoBehaviour
 
             case InteractionState.Grabbed:
                 meshRenderer.material = selectedMaterial;
+                visuals.Pulse(true);
                 break;
 
             case InteractionState.ForceFeedback:
                 meshRenderer.material = selectedMaterial;
+                visuals.Pulse(true);
                 break;
 
             case InteractionState.Releasing:
