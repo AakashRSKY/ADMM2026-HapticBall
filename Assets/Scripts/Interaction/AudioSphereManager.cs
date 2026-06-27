@@ -9,8 +9,7 @@ public class AudioSphereManager : MonoBehaviour
 
     private MeshRenderer meshRenderer;
 
-    private bool isSelected = false;
-    private bool isGrabbed = false;
+    private InteractionState currentState = InteractionState.Idle;
 
     private void Awake()
     {
@@ -20,31 +19,35 @@ public class AudioSphereManager : MonoBehaviour
 
     public void SetTargeted(bool targeted)
     {
-        if (isSelected)
+        if (currentState == InteractionState.Selected ||
+            currentState == InteractionState.Grabbed)
         {
-            return; // Do not change material if already selected
+            return;
         }
         meshRenderer.material = targeted ? targetedMaterial : idleMaterial;
     }
 
     public void Select()
     {
-        isSelected = true;
+        currentState = InteractionState.Selected;
+
         meshRenderer.material = selectedMaterial;
+
         Debug.Log($"{gameObject.name} selected.");
     }
 
     public bool IsSelected()
     {
-        return isSelected;
+        return currentState == InteractionState.Selected ||
+            currentState == InteractionState.Grabbed;
     }
 
     public void Grab(Transform grabPoint)
     {
-        if (!isSelected)
+        if (currentState != InteractionState.Selected)
             return;
 
-        isGrabbed = true;
+        currentState = InteractionState.Grabbed;
 
         transform.SetParent(grabPoint);
         transform.localPosition = Vector3.zero;
@@ -52,10 +55,10 @@ public class AudioSphereManager : MonoBehaviour
 
     public void Release()
     {
-        if (!isGrabbed)
+        if (currentState != InteractionState.Grabbed)
             return;
 
-        isGrabbed = false;
+        currentState = InteractionState.Selected;
 
         transform.SetParent(null);
     }
