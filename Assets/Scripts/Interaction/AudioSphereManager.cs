@@ -14,6 +14,9 @@ public class AudioSphereManager : MonoBehaviour
 
     private AudioSphereVisuals visuals;
 
+    [Header("UI")]
+    [SerializeField] private GameObject audioControlPanel;
+
     private Transform grabPoint;
 
     [SerializeField] private float smoothTime = 0.15f;
@@ -24,6 +27,10 @@ public class AudioSphereManager : MonoBehaviour
     private void Awake()
     {
         visuals = GetComponent<AudioSphereVisuals>();
+        if (audioControlPanel != null)
+        {
+            audioControlPanel.SetActive(false);
+        }
 
         ApplyMaterial(idleMaterial);
     }
@@ -33,7 +40,7 @@ public class AudioSphereManager : MonoBehaviour
         if (currentState == InteractionState.Grabbed && grabPoint != null)
         {
             Debug.Log(Vector3.Distance(transform.position, grabPoint.position));
-            
+
             transform.position = Vector3.SmoothDamp(
                 transform.position,
                 grabPoint.position,
@@ -128,6 +135,10 @@ public class AudioSphereManager : MonoBehaviour
             return;
 
         ChangeState(InteractionState.Grabbed);
+        if (audioControlPanel != null)
+        {
+            audioControlPanel.SetActive(true);
+        }
 
         this.grabPoint = grabPoint;
 
@@ -142,6 +153,10 @@ public class AudioSphereManager : MonoBehaviour
         ChangeState(InteractionState.Selected);
 
         grabPoint = null;
+        if (audioControlPanel != null)
+        {
+            audioControlPanel.SetActive(false);
+        }
 
         transform.SetParent(null);
     }
