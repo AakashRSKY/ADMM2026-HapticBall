@@ -171,9 +171,9 @@ MonoBehaviour:
   idleMaterial: {fileID: 2100000, guid: b0f38ea3d79e3ff4e99d0bb0a5a5af1c, type: 2}
   targetedMaterial: {fileID: 2100000, guid: 33182442e66731b489bae746e23d820b, type: 2}
   selectedMaterial: {fileID: 2100000, guid: d2451c3dc5a96fd4cac8aee1284c1108, type: 2}
-  coreRenderer: {fileID: 0}
-  shellRenderer: {fileID: 0}
-  glowRenderer: {fileID: 0}
+  coreRenderer: {fileID: 636141877}
+  shellRenderer: {fileID: 1776335082}
+  glowRenderer: {fileID: 1141042791}
 --- !u!135 &65525747
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -288,6 +288,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1910223404}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &636141877 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 2726818825398526381, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
+  m_PrefabInstance: {fileID: 6964586753774080541}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &708641909
 GameObject:
   m_ObjectHideFlags: 0
@@ -460,6 +465,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1910223404}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &1141042791 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 6352928278376083040, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
+  m_PrefabInstance: {fileID: 6964586753774080541}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1581482696
 GameObject:
   m_ObjectHideFlags: 0
@@ -587,6 +597,11 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!23 &1776335082 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 789786602615439736, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
+  m_PrefabInstance: {fileID: 6964586753774080541}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1910223403
 GameObject:
   m_ObjectHideFlags: 0
@@ -860,15 +875,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4853782253206376457, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.65
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 4853782253206376457, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.65
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 4853782253206376457, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.65
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 6352928278376083040, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'

@@ -15,7 +15,9 @@ public class AudioSphereManager : MonoBehaviour
     private AudioSphereVisuals visuals;
 
     private Transform grabPoint;
-    private float grabSpeed = 6f;
+
+    [SerializeField] private float smoothTime = 0.15f;
+    private Vector3 grabVelocity;
 
     private InteractionState currentState = InteractionState.Idle;
 
@@ -30,10 +32,13 @@ public class AudioSphereManager : MonoBehaviour
     {
         if (currentState == InteractionState.Grabbed && grabPoint != null)
         {
-            transform.position = Vector3.Lerp(
+            Debug.Log(Vector3.Distance(transform.position, grabPoint.position));
+            
+            transform.position = Vector3.SmoothDamp(
                 transform.position,
                 grabPoint.position,
-                grabSpeed * Time.deltaTime);
+                ref grabVelocity,
+                smoothTime);
         }
     }
 
@@ -125,6 +130,8 @@ public class AudioSphereManager : MonoBehaviour
         ChangeState(InteractionState.Grabbed);
 
         this.grabPoint = grabPoint;
+
+        Debug.Log("GrabPoint = " + (grabPoint != null ? grabPoint.name : "NULL"));
     }
 
     public void Release()
