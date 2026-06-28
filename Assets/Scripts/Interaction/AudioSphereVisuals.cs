@@ -65,12 +65,13 @@ public class AudioSphereVisuals : MonoBehaviour
     // -------------------------
     public void SetTreble(float value)
     {
-        Color shellColor = Color.Lerp(
-            new Color(0.7f, 0.9f, 1f),
-            Color.white,
-            value);
+        float intensity = Mathf.Lerp(1f, 2.5f, value);
 
-        shellMaterial.color = shellColor;
+        shellMaterial.EnableKeyword("_EMISSION");
+
+        shellMaterial.SetColor(
+            "_EmissionColor",
+            new Color(0.85f, 0.95f, 1f) * intensity);
     }
 
     // -------------------------

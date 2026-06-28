@@ -38,9 +38,13 @@ public class AudioSphereManager : MonoBehaviour
     {
         interactionManager = FindAnyObjectByType<InteractionManager>();
         visuals = GetComponent<AudioSphereVisuals>();
+        ApplyMaterial(idleMaterial);
+    }
+
+    private void Start()
+    {
         originalPosition = transform.position;
         originalRotation = transform.rotation;
-        ApplyMaterial(idleMaterial);
     }
 
     private void Update()
@@ -79,12 +83,17 @@ public class AudioSphereManager : MonoBehaviour
     public void ReturnHome()
     {
         grabPoint = null;
+
         returningHome = true;
 
         ChangeState(InteractionState.Idle);
 
         if (panelAnimator != null)
+        {
             panelAnimator.Hide();
+
+            panelAnimator.transform.SetParent(null);
+        }
     }
 
     private void ApplyMaterial(Material material)
@@ -175,10 +184,14 @@ public class AudioSphereManager : MonoBehaviour
 
         ChangeState(InteractionState.Grabbed);
         interactionManager.SetCurrentGrabbedOrb(this);
+
         if (panelAnimator != null)
         {
             panelAnimator.Show();
             audioManager.SelectSource(sourceData);
+            panelAnimator.transform.SetParent(transform);
+            panelAnimator.transform.localPosition = new Vector3(-1.5f, 0.15f, 0f);
+            panelAnimator.transform.localRotation = Quaternion.identity;
         }
 
         this.grabPoint = grabPoint;
@@ -190,17 +203,6 @@ public class AudioSphereManager : MonoBehaviour
     {
         if (currentState != InteractionState.Grabbed)
             return;
-
-        ChangeState(InteractionState.Selected);
-
-        if (panelAnimator != null)
-        {
-            panelAnimator.Hide();
-        }
-
-        grabPoint = null;
-
-        transform.SetParent(null);
 
         ReturnHome();
     }

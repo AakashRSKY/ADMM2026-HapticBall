@@ -1410,6 +1410,7 @@ GameObject:
   - component: {fileID: 242376540}
   - component: {fileID: 242376543}
   - component: {fileID: 242376544}
+  - component: {fileID: 242376545}
   m_Layer: 5
   m_Name: AudioControlPanel
   m_TagString: Untagged
@@ -1532,6 +1533,18 @@ MonoBehaviour:
   bassSlider: {fileID: 796088198}
   trebleSlider: {fileID: 1295712952}
   pitchSlider: {fileID: 931849370}
+--- !u!114 &242376545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 242376538}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46228c91c08dee74d8529d7fde7388e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BillboardUI
 --- !u!1 &246033794
 GameObject:
   m_ObjectHideFlags: 0
@@ -3473,6 +3486,7 @@ GameObject:
   - component: {fileID: 541135449}
   - component: {fileID: 541135447}
   - component: {fileID: 541135448}
+  - component: {fileID: 541135453}
   m_Layer: 5
   m_Name: AudioControlPanel
   m_TagString: Untagged
@@ -3595,6 +3609,18 @@ RectTransform:
   m_AnchoredPosition: {x: -1.5, y: 0.5}
   m_SizeDelta: {x: 1101, y: 505}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &541135453
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 541135446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46228c91c08dee74d8529d7fde7388e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BillboardUI
 --- !u!1 &551577985
 GameObject:
   m_ObjectHideFlags: 0
@@ -9013,6 +9039,7 @@ GameObject:
   - component: {fileID: 1587258698}
   - component: {fileID: 1587258696}
   - component: {fileID: 1587258697}
+  - component: {fileID: 1587258702}
   m_Layer: 5
   m_Name: AudioControlPanel
   m_TagString: Untagged
@@ -9135,6 +9162,18 @@ RectTransform:
   m_AnchoredPosition: {x: -1.5, y: 0.5}
   m_SizeDelta: {x: 1101, y: 505}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1587258702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1587258695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46228c91c08dee74d8529d7fde7388e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BillboardUI
 --- !u!1 &1589031546
 GameObject:
   m_ObjectHideFlags: 0
