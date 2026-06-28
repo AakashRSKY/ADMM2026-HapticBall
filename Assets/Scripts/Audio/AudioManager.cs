@@ -45,16 +45,14 @@ public class AudioManager : MonoBehaviour
 
     public void SetVolume(float value)
     {
-        volume = value;
+        if (currentSource == null)
+            return;
 
-        if (roomSpeaker != null)
+        currentSource.volume = value;
+
+        if (currentSource.audioSource != null)
         {
-            if (currentSource != null &&
-                currentSource.audioSource != null)
-            {
-                currentSource.volume = value;
-                currentSource.audioSource.volume = value;
-            }
+            currentSource.audioSource.volume = value;
         }
 
         Debug.Log($"Volume = {value:F2}");
@@ -72,9 +70,18 @@ public class AudioManager : MonoBehaviour
         Debug.Log($"Treble = {value:F2}");
     }
 
-    public void SetSpatialWidth(float value)
+    public void SetPitch(float value)
     {
-        spatialWidth = value;
-        Debug.Log($"Spatial Width = {value:F2}");
+        if (currentSource == null)
+            return;
+
+        currentSource.pitch = value;
+
+        if (currentSource.audioSource != null)
+        {
+            currentSource.audioSource.pitch = value;
+        }
+
+        Debug.Log($"Pitch = {value:F2}");
     }
 }

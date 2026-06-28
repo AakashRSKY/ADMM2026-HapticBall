@@ -12,7 +12,7 @@ public class PanelUIManager : MonoBehaviour
     [SerializeField] private Slider volumeSlider;
     [SerializeField] private Slider bassSlider;
     [SerializeField] private Slider trebleSlider;
-    [SerializeField] private Slider spatialSlider;
+    [SerializeField] private Slider pitchSlider;
 
     public void UpdatePanel(AudioSourceData source)
     {
@@ -25,6 +25,6 @@ public class PanelUIManager : MonoBehaviour
         volumeSlider.SetValueWithoutNotify(source.volume);
         bassSlider.SetValueWithoutNotify(source.bass);
         trebleSlider.SetValueWithoutNotify(source.treble);
-        spatialSlider.SetValueWithoutNotify(source.spatialWidth);
+        pitchSlider.SetValueWithoutNotify(source.pitch);
     }
 }

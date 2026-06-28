@@ -504,7 +504,7 @@ GameObject:
   - component: {fileID: 164493361}
   - component: {fileID: 164493360}
   m_Layer: 5
-  m_Name: TrebleLabel
+  m_Name: InsTrebleLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -691,7 +691,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: b069e2d8482ee3b4db7d662c5bb841b7, type: 3}
+  m_Resource: {fileID: 8300000, guid: 0fee31516b2b49941bde27ee3c00c475, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -737,7 +737,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 1
+      value: 0
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -863,7 +863,7 @@ GameObject:
   - component: {fileID: 193566192}
   - component: {fileID: 193566193}
   m_Layer: 5
-  m_Name: VolumeSlider
+  m_Name: RoomVolumeSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1249,7 +1249,7 @@ GameObject:
   - component: {fileID: 226426708}
   - component: {fileID: 226426707}
   m_Layer: 5
-  m_Name: TrebleLabel
+  m_Name: RoomTrebleLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2261,7 +2261,7 @@ GameObject:
   - component: {fileID: 379152176}
   - component: {fileID: 379152175}
   m_Layer: 5
-  m_Name: SpatialLabel
+  m_Name: InsPitchLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2306,7 +2306,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Spatial
+  m_text: Pitch
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2448,7 +2448,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: b069e2d8482ee3b4db7d662c5bb841b7, type: 3}
+  m_Resource: {fileID: 8300000, guid: f9bb0aa541051664eaa99a8251d8e036, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -2494,7 +2494,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 1
+      value: 0
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -2764,6 +2764,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LaptopOrb
       objectReference: {fileID: 0}
+    - target: {fileID: 8459629459701919223, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8466370956076428175, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.2
@@ -3012,7 +3016,7 @@ GameObject:
   - component: {fileID: 492336876}
   - component: {fileID: 492336875}
   m_Layer: 5
-  m_Name: BassLabel
+  m_Name: InsBassLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3298,7 +3302,7 @@ GameObject:
   - component: {fileID: 527359588}
   - component: {fileID: 527359587}
   m_Layer: 5
-  m_Name: SettingRow_Spatial
+  m_Name: SettingRow_Pitch
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3511,7 +3515,7 @@ GameObject:
   - component: {fileID: 551577988}
   - component: {fileID: 551577987}
   m_Layer: 5
-  m_Name: BassLabel
+  m_Name: LapBassLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3723,7 +3727,7 @@ GameObject:
   - component: {fileID: 559734097}
   - component: {fileID: 559734096}
   m_Layer: 5
-  m_Name: TrebleLabel
+  m_Name: LapTrebleLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3895,7 +3899,7 @@ GameObject:
   - component: {fileID: 591289713}
   - component: {fileID: 591289714}
   m_Layer: 5
-  m_Name: BassSlider
+  m_Name: LapBassSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4061,7 +4065,7 @@ GameObject:
   - component: {fileID: 622485946}
   - component: {fileID: 622485945}
   m_Layer: 5
-  m_Name: BassLabel
+  m_Name: RoomBassLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4716,7 +4720,7 @@ GameObject:
   - component: {fileID: 796088197}
   - component: {fileID: 796088198}
   m_Layer: 5
-  m_Name: BassSlider
+  m_Name: RoomBassSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4918,7 +4922,7 @@ GameObject:
   - component: {fileID: 861483286}
   - component: {fileID: 861483285}
   m_Layer: 5
-  m_Name: SettingRow_Spatial
+  m_Name: SettingRow_Pitch
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5499,7 +5503,7 @@ GameObject:
   - component: {fileID: 931849369}
   - component: {fileID: 931849370}
   m_Layer: 5
-  m_Name: SpatialSlider
+  m_Name: RoomPitchSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5589,7 +5593,7 @@ GameObject:
   - component: {fileID: 945075033}
   - component: {fileID: 945075034}
   m_Layer: 5
-  m_Name: VolumeSlider
+  m_Name: InsVolumeSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6171,11 +6175,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 999689387}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad3b59b39457a8149b3b0a978d817e07, type: 3}
+  m_Script: {fileID: 11500000, guid: 35221f20d7651aa4f98f5319b603f385, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VolumeController
-  volumeSlider: {fileID: 193566193}
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSettingController
+  slider: {fileID: 193566193}
   audioManager: {fileID: 1845474807}
+  parameter: 0
 --- !u!1 &1033938487
 GameObject:
   m_ObjectHideFlags: 0
@@ -6188,7 +6193,7 @@ GameObject:
   - component: {fileID: 1033938490}
   - component: {fileID: 1033938489}
   m_Layer: 5
-  m_Name: VolumeLabel
+  m_Name: RoomVolumeLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6596,7 +6601,7 @@ GameObject:
   - component: {fileID: 1227132405}
   - component: {fileID: 1227132404}
   m_Layer: 5
-  m_Name: VolumeLabel
+  m_Name: InsVolumeLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7049,7 +7054,7 @@ GameObject:
   - component: {fileID: 1295712951}
   - component: {fileID: 1295712952}
   m_Layer: 5
-  m_Name: TrebleSlider
+  m_Name: RoomTrebleSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7333,7 +7338,7 @@ GameObject:
   - component: {fileID: 1345329719}
   - component: {fileID: 1345329720}
   m_Layer: 5
-  m_Name: TrebleSlider
+  m_Name: LapTrebleSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7499,7 +7504,7 @@ GameObject:
   - component: {fileID: 1381594958}
   - component: {fileID: 1381594957}
   m_Layer: 5
-  m_Name: SpatialLabel
+  m_Name: LapPitchLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7544,7 +7549,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Spatial
+  m_text: Pitch
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -7711,7 +7716,7 @@ GameObject:
   - component: {fileID: 1437796651}
   - component: {fileID: 1437796650}
   m_Layer: 5
-  m_Name: VolumeLabel
+  m_Name: LapVolumeLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9152,7 +9157,7 @@ GameObject:
   - component: {fileID: 1612633935}
   - component: {fileID: 1612633934}
   m_Layer: 5
-  m_Name: SpatialSlider
+  m_Name: InsPitchSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9275,7 +9280,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: b069e2d8482ee3b4db7d662c5bb841b7, type: 3}
+  m_Resource: {fileID: 8300000, guid: 268db9dd0290ac6488b0b5cf72fc2863, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -9321,7 +9326,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 1
+      value: 0
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -9542,7 +9547,7 @@ GameObject:
   - component: {fileID: 1664679407}
   - component: {fileID: 1664679408}
   m_Layer: 5
-  m_Name: VolumeSlider
+  m_Name: LapVolumeSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9780,7 +9785,7 @@ GameObject:
   - component: {fileID: 1738471222}
   - component: {fileID: 1738471221}
   m_Layer: 5
-  m_Name: SpatialLabel
+  m_Name: RoomPitchLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9825,7 +9830,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Spatial
+  m_text: Pitch
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -10355,7 +10360,7 @@ GameObject:
   - component: {fileID: 1890766655}
   - component: {fileID: 1890766656}
   m_Layer: 5
-  m_Name: BassSlider
+  m_Name: InsBassSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11040,7 +11045,7 @@ GameObject:
   - component: {fileID: 2027669034}
   - component: {fileID: 2027669033}
   m_Layer: 5
-  m_Name: SpatialSlider
+  m_Name: LapPitchSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11167,7 +11172,7 @@ GameObject:
   - component: {fileID: 2076123924}
   - component: {fileID: 2076123923}
   m_Layer: 5
-  m_Name: SettingRow_Spatial
+  m_Name: SettingRow_Pitch
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11403,7 +11408,7 @@ GameObject:
   - component: {fileID: 2116882029}
   - component: {fileID: 2116882030}
   m_Layer: 5
-  m_Name: TrebleSlider
+  m_Name: InsTrebleSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
