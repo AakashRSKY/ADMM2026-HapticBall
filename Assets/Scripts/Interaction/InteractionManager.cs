@@ -5,6 +5,8 @@ public class InteractionManager : MonoBehaviour
     public static InteractionManager Instance;
 
     private AudioSphereManager selectedSphere;
+    private AudioSphereManager currentGrabbedOrb;
+    private AudioSphereManager currentSelectedOrb;
 
     private void Awake()
     {
@@ -31,5 +33,27 @@ public class InteractionManager : MonoBehaviour
     public AudioSphereManager GetSelectedSphere()
     {
         return selectedSphere;
+    }
+
+    public void SetCurrentGrabbedOrb(AudioSphereManager orb)
+    {
+        if (currentGrabbedOrb != null &&
+            currentGrabbedOrb != orb)
+        {
+            currentGrabbedOrb.ReturnHome();
+        }
+
+        currentGrabbedOrb = orb;
+    }
+
+    public void SetCurrentSelectedOrb(AudioSphereManager orb)
+    {
+        if (currentSelectedOrb != null &&
+            currentSelectedOrb != orb)
+        {
+            currentSelectedOrb.Deselect();
+        }
+
+        currentSelectedOrb = orb;
     }
 }

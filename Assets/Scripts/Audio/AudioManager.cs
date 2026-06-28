@@ -34,6 +34,13 @@ public class AudioManager : MonoBehaviour
 
         if (panelUI != null)
             panelUI.UpdatePanel(source);
+
+        if (currentSource.audioSource != null)
+        {
+            currentSource.audioSource.volume = currentSource.volume;
+        }
+
+        Debug.Log("Selected: " + currentSource.deviceName);
     }
 
     public void SetVolume(float value)

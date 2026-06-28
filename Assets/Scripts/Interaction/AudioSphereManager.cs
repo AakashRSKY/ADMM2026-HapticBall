@@ -11,10 +11,18 @@ public class AudioSphereManager : MonoBehaviour
     [SerializeField] private MeshRenderer coreRenderer;
     [SerializeField] private MeshRenderer shellRenderer;
     [SerializeField] private MeshRenderer glowRenderer;
+
     [SerializeField] private AudioSourceData sourceData;
+    
+    [Header("Managers")]
     [SerializeField] private AudioManager audioManager;
 
     private AudioSphereVisuals visuals;
+    private Vector3 originalPosition;
+    private Quaternion originalRotation;
+    private InteractionManager interactionManager;
+
+    private bool returningHome;
 
     [Header("UI")]
     [SerializeField] private AudioControlPanelAnimator panelAnimator;
@@ -28,8 +36,10 @@ public class AudioSphereManager : MonoBehaviour
 
     private void Awake()
     {
+        interactionManager = FindAnyObjectByType<InteractionManager>();
         visuals = GetComponent<AudioSphereVisuals>();
-        
+        originalPosition = transform.position;
+        originalRotation = transform.rotation;
         ApplyMaterial(idleMaterial);
     }
 
@@ -45,6 +55,36 @@ public class AudioSphereManager : MonoBehaviour
                 ref grabVelocity,
                 smoothTime);
         }
+
+        if (returningHome)
+        {
+            transform.position = Vector3.SmoothDamp(
+                transform.position,
+                originalPosition,
+                ref grabVelocity,
+                smoothTime);
+
+            transform.rotation = Quaternion.Slerp(
+                transform.rotation,
+                originalRotation,
+                Time.deltaTime * 8f);
+
+            if (Vector3.Distance(transform.position, originalPosition) < 0.01f)
+            {
+                returningHome = false;
+            }
+        }
+    }
+
+    public void ReturnHome()
+    {
+        grabPoint = null;
+        returningHome = true;
+
+        ChangeState(InteractionState.Idle);
+
+        if (panelAnimator != null)
+            panelAnimator.Hide();
     }
 
     private void ApplyMaterial(Material material)
@@ -117,6 +157,7 @@ public class AudioSphereManager : MonoBehaviour
     public void Select()
     {
         ChangeState(InteractionState.Selected);
+        interactionManager.SetCurrentSelectedOrb(this);
 
         Debug.Log($"{gameObject.name} selected.");
     }
@@ -133,6 +174,7 @@ public class AudioSphereManager : MonoBehaviour
             return;
 
         ChangeState(InteractionState.Grabbed);
+        interactionManager.SetCurrentGrabbedOrb(this);
         if (panelAnimator != null)
         {
             panelAnimator.Show();
@@ -159,5 +201,15 @@ public class AudioSphereManager : MonoBehaviour
         grabPoint = null;
 
         transform.SetParent(null);
+
+        ReturnHome();
+    }
+
+    public void Deselect()
+    {
+        if(currentState == InteractionState.Grabbed)
+            ReturnHome();
+
+        ChangeState(InteractionState.Idle);
     }
 }
