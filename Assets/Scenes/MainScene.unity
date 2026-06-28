@@ -119,6 +119,82 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &65525742 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8459629459701919223, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
+  m_PrefabInstance: {fileID: 6964586753774080541}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &65525744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 65525742}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b4dd79478c0c974cacdafb56965f575, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioOrbAnimator
+  floatAmplitude: 0.02
+  floatSpeed: 1
+  energyCore: {fileID: 0}
+  energyShell: {fileID: 0}
+  glowLayer: {fileID: 0}
+  shellRotationSpeed: 5
+--- !u!114 &65525745
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 65525742}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89f85e9d082ee5b4aa455bc462cf505d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSphereVisuals
+  pulseSpeed: 2
+  pulseAmount: 0.05
+--- !u!114 &65525746
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 65525742}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 813a95b1aa8e6d44996635b02cfdc22b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSphereManager
+  idleMaterial: {fileID: 2100000, guid: b0f38ea3d79e3ff4e99d0bb0a5a5af1c, type: 2}
+  targetedMaterial: {fileID: 2100000, guid: 33182442e66731b489bae746e23d820b, type: 2}
+  selectedMaterial: {fileID: 2100000, guid: d2451c3dc5a96fd4cac8aee1284c1108, type: 2}
+  coreRenderer: {fileID: 0}
+  shellRenderer: {fileID: 0}
+  glowRenderer: {fileID: 0}
+--- !u!135 &65525747
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 65525742}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.6
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &79353202
 GameObject:
   m_ObjectHideFlags: 0
@@ -854,10 +930,23 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3406924033710953201, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8459629459701919223, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 65525744}
+    - targetCorrespondingSourceObject: {fileID: 8459629459701919223, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 65525747}
+    - targetCorrespondingSourceObject: {fileID: 8459629459701919223, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 65525746}
+    - targetCorrespondingSourceObject: {fileID: 8459629459701919223, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 65525745}
   m_SourcePrefab: {fileID: 100100000, guid: 1ace16c293e69304ab689b406ca1e9d5, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

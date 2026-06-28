@@ -7,7 +7,11 @@ public class AudioSphereManager : MonoBehaviour
     [SerializeField] private Material targetedMaterial;
     [SerializeField] private Material selectedMaterial;
 
-    private MeshRenderer meshRenderer;
+    [Header("Orb Renderers")]
+    [SerializeField] private MeshRenderer coreRenderer;
+    [SerializeField] private MeshRenderer shellRenderer;
+    [SerializeField] private MeshRenderer glowRenderer;
+
     private AudioSphereVisuals visuals;
 
     private Transform grabPoint;
@@ -17,9 +21,9 @@ public class AudioSphereManager : MonoBehaviour
 
     private void Awake()
     {
-        meshRenderer = GetComponent<MeshRenderer>();
-        meshRenderer.material = idleMaterial;
         visuals = GetComponent<AudioSphereVisuals>();
+
+        ApplyMaterial(idleMaterial);
     }
 
     private void Update()
@@ -33,39 +37,53 @@ public class AudioSphereManager : MonoBehaviour
         }
     }
 
+    private void ApplyMaterial(Material material)
+    {
+        Debug.Log("ApplyMaterial called");
+
+        if (coreRenderer == null)
+        {
+            Debug.LogError("Core Renderer is NULL!");
+            return;
+        }
+
+        Debug.Log("Applying material: " + material.name);
+
+        coreRenderer.material = material;
+    }
+
     private void ChangeState(InteractionState newState)
     {
         currentState = newState;
 
-        // Stop pulsing by default
         visuals.Pulse(false);
 
         switch (currentState)
         {
             case InteractionState.Idle:
-                meshRenderer.material = idleMaterial;
+                ApplyMaterial(idleMaterial);
                 break;
 
             case InteractionState.Targeted:
-                meshRenderer.material = targetedMaterial;
+                ApplyMaterial(targetedMaterial);
                 break;
 
             case InteractionState.Selected:
-                meshRenderer.material = selectedMaterial;
+                ApplyMaterial(selectedMaterial);
                 break;
 
             case InteractionState.Grabbed:
-                meshRenderer.material = selectedMaterial;
+                ApplyMaterial(selectedMaterial);
                 visuals.Pulse(true);
                 break;
 
             case InteractionState.ForceFeedback:
-                meshRenderer.material = selectedMaterial;
+                ApplyMaterial(selectedMaterial);
                 visuals.Pulse(true);
                 break;
 
             case InteractionState.Releasing:
-                meshRenderer.material = selectedMaterial;
+                ApplyMaterial(selectedMaterial);
                 break;
         }
 
@@ -96,7 +114,7 @@ public class AudioSphereManager : MonoBehaviour
     public bool IsSelected()
     {
         return currentState == InteractionState.Selected ||
-            currentState == InteractionState.Grabbed;
+               currentState == InteractionState.Grabbed;
     }
 
     public void Grab(Transform grabPoint)
@@ -115,6 +133,7 @@ public class AudioSphereManager : MonoBehaviour
             return;
 
         ChangeState(InteractionState.Selected);
+
         grabPoint = null;
 
         transform.SetParent(null);
