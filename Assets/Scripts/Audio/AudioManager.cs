@@ -4,9 +4,10 @@ public class AudioManager : MonoBehaviour
 {
     [Header("Audio Source")]
     [SerializeField] private AudioSource roomSpeaker;
-    private AudioSourceData currentSource;
     [SerializeField] private PanelUIManager panelUI;
-
+    private AudioSourceData currentSource;
+    private AudioSphereVisuals currentVisuals;
+    
     [Header("Current Audio Settings")]
     [Range(0f, 1f)]
     public float volume = 0.8f;
@@ -18,7 +19,7 @@ public class AudioManager : MonoBehaviour
     public float treble = 0.6f;
 
     [Range(0f, 1f)]
-    public float spatialWidth = 0.7f;
+    public float pitch = 0.7f;
 
     private void Start()
     {
@@ -31,6 +32,7 @@ public class AudioManager : MonoBehaviour
     public void SelectSource(AudioSourceData source)
     {
         currentSource = source;
+        currentVisuals = source.visuals;
 
         if (panelUI != null)
             panelUI.UpdatePanel(source);
@@ -38,6 +40,7 @@ public class AudioManager : MonoBehaviour
         if (currentSource.audioSource != null)
         {
             currentSource.audioSource.volume = currentSource.volume;
+            currentSource.audioSource.pitch = currentSource.pitch;
         }
 
         Debug.Log("Selected: " + currentSource.deviceName);
@@ -55,18 +58,41 @@ public class AudioManager : MonoBehaviour
             currentSource.audioSource.volume = value;
         }
 
+        if (currentVisuals != null)
+        {
+            currentVisuals.SetVolume(value);
+        }
+
         Debug.Log($"Volume = {value:F2}");
     }
 
     public void SetBass(float value)
     {
-        bass = value;
+        if (currentSource == null)
+            return;
+
+        currentSource.bass = value;
+
+        if (currentVisuals != null)
+        {
+            currentVisuals.SetBass(value);
+        }
+
         Debug.Log($"Bass = {value:F2}");
     }
 
     public void SetTreble(float value)
     {
-        treble = value;
+        if (currentSource == null)
+            return;
+
+        currentSource.treble = value;
+
+        if (currentVisuals != null)
+        {
+            currentVisuals.SetTreble(value);
+        }
+
         Debug.Log($"Treble = {value:F2}");
     }
 
@@ -76,6 +102,11 @@ public class AudioManager : MonoBehaviour
             return;
 
         currentSource.pitch = value;
+
+        if (currentVisuals != null)
+        {
+            currentVisuals.SetPitch(value);
+        }
 
         if (currentSource.audioSource != null)
         {

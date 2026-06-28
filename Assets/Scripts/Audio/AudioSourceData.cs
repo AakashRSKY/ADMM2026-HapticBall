@@ -13,4 +13,5 @@ public class AudioSourceData : MonoBehaviour
 
     [Header("Audio")]
     public AudioSource audioSource;
+    public AudioSphereVisuals visuals;
 }
