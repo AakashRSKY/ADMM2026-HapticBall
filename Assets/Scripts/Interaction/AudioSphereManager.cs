@@ -11,11 +11,13 @@ public class AudioSphereManager : MonoBehaviour
     [SerializeField] private MeshRenderer coreRenderer;
     [SerializeField] private MeshRenderer shellRenderer;
     [SerializeField] private MeshRenderer glowRenderer;
+    [SerializeField] private AudioSourceData sourceData;
+    [SerializeField] private AudioManager audioManager;
 
     private AudioSphereVisuals visuals;
 
     [Header("UI")]
-    [SerializeField] private GameObject audioControlPanel;
+    [SerializeField] private AudioControlPanelAnimator panelAnimator;
 
     private Transform grabPoint;
 
@@ -27,11 +29,7 @@ public class AudioSphereManager : MonoBehaviour
     private void Awake()
     {
         visuals = GetComponent<AudioSphereVisuals>();
-        if (audioControlPanel != null)
-        {
-            audioControlPanel.SetActive(false);
-        }
-
+        
         ApplyMaterial(idleMaterial);
     }
 
@@ -135,9 +133,10 @@ public class AudioSphereManager : MonoBehaviour
             return;
 
         ChangeState(InteractionState.Grabbed);
-        if (audioControlPanel != null)
+        if (panelAnimator != null)
         {
-            audioControlPanel.SetActive(true);
+            panelAnimator.Show();
+            audioManager.SelectSource(sourceData);
         }
 
         this.grabPoint = grabPoint;
@@ -152,11 +151,12 @@ public class AudioSphereManager : MonoBehaviour
 
         ChangeState(InteractionState.Selected);
 
-        grabPoint = null;
-        if (audioControlPanel != null)
+        if (panelAnimator != null)
         {
-            audioControlPanel.SetActive(false);
+            panelAnimator.Hide();
         }
+
+        grabPoint = null;
 
         transform.SetParent(null);
     }
