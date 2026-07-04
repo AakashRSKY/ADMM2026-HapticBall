@@ -21,20 +21,6 @@ public class InteractionManager : MonoBehaviour
         Debug.Log("InteractionManager initialized.");
     }
 
-    public void SelectSphere(AudioSphereManager sphere)
-    {
-        if (selectedSphere == sphere)
-            return;
-
-        selectedSphere = sphere;
-        selectedSphere.Select();
-    }
-
-    public AudioSphereManager GetSelectedSphere()
-    {
-        return selectedSphere;
-    }
-
     public void SetCurrentGrabbedOrb(AudioSphereManager orb)
     {
         if (currentGrabbedOrb != null &&
@@ -44,16 +30,5 @@ public class InteractionManager : MonoBehaviour
         }
 
         currentGrabbedOrb = orb;
-    }
-
-    public void SetCurrentSelectedOrb(AudioSphereManager orb)
-    {
-        if (currentSelectedOrb != null &&
-            currentSelectedOrb != orb)
-        {
-            currentSelectedOrb.Deselect();
-        }
-
-        currentSelectedOrb = orb;
     }
 }

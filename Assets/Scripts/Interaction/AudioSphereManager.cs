@@ -2,17 +2,13 @@ using UnityEngine;
 
 public class AudioSphereManager : MonoBehaviour
 {
-    [Header("Materials")]
-    [SerializeField] private Material idleMaterial;
-    [SerializeField] private Material targetedMaterial;
-    [SerializeField] private Material selectedMaterial;
-
     [Header("Orb Renderers")]
     [SerializeField] private MeshRenderer coreRenderer;
     [SerializeField] private MeshRenderer shellRenderer;
     [SerializeField] private MeshRenderer glowRenderer;
 
     [SerializeField] private AudioSourceData sourceData;
+    [SerializeField] private Transform panelAnchor;
     
     [Header("Managers")]
     [SerializeField] private AudioManager audioManager;
@@ -38,7 +34,7 @@ public class AudioSphereManager : MonoBehaviour
     {
         interactionManager = FindAnyObjectByType<InteractionManager>();
         visuals = GetComponent<AudioSphereVisuals>();
-        ApplyMaterial(idleMaterial);
+        ChangeState(InteractionState.Idle);
     }
 
     private void Start()
@@ -92,58 +88,16 @@ public class AudioSphereManager : MonoBehaviour
         {
             panelAnimator.Hide();
 
-            panelAnimator.transform.SetParent(null);
         }
-    }
-
-    private void ApplyMaterial(Material material)
-    {
-        Debug.Log("ApplyMaterial called");
-
-        if (coreRenderer == null)
-        {
-            Debug.LogError("Core Renderer is NULL!");
-            return;
-        }
-
-        Debug.Log("Applying material: " + material.name);
-
-        coreRenderer.material = material;
     }
 
     private void ChangeState(InteractionState newState)
     {
         currentState = newState;
 
-        visuals.Pulse(false);
-
-        switch (currentState)
+        if (visuals != null)
         {
-            case InteractionState.Idle:
-                ApplyMaterial(idleMaterial);
-                break;
-
-            case InteractionState.Targeted:
-                ApplyMaterial(targetedMaterial);
-                break;
-
-            case InteractionState.Selected:
-                ApplyMaterial(selectedMaterial);
-                break;
-
-            case InteractionState.Grabbed:
-                ApplyMaterial(selectedMaterial);
-                visuals.Pulse(true);
-                break;
-
-            case InteractionState.ForceFeedback:
-                ApplyMaterial(selectedMaterial);
-                visuals.Pulse(true);
-                break;
-
-            case InteractionState.Releasing:
-                ApplyMaterial(selectedMaterial);
-                break;
+            visuals.SetState(currentState);
         }
 
         Debug.Log($"State changed to {currentState}");
@@ -151,18 +105,15 @@ public class AudioSphereManager : MonoBehaviour
 
     public void SetTargeted(bool targeted)
     {
-        if (currentState == InteractionState.Selected ||
-            currentState == InteractionState.Grabbed)
-        {
+        if (currentState == InteractionState.Grabbed)
             return;
-        }
 
-        if (targeted)
-            ChangeState(InteractionState.Targeted);
-        else
-            ChangeState(InteractionState.Idle);
+        ChangeState(targeted ?
+            InteractionState.Targeted :
+            InteractionState.Idle);
     }
 
+    /*
     public void Select()
     {
         ChangeState(InteractionState.Selected);
@@ -170,16 +121,16 @@ public class AudioSphereManager : MonoBehaviour
 
         Debug.Log($"{gameObject.name} selected.");
     }
+    */
 
-    public bool IsSelected()
+    public bool IsGrabbed()
     {
-        return currentState == InteractionState.Selected ||
-               currentState == InteractionState.Grabbed;
+        return currentState == InteractionState.Grabbed;
     }
 
     public void Grab(Transform grabPoint)
     {
-        if (currentState != InteractionState.Selected)
+        if (currentState == InteractionState.Grabbed)
             return;
 
         ChangeState(InteractionState.Grabbed);
@@ -187,11 +138,7 @@ public class AudioSphereManager : MonoBehaviour
 
         if (panelAnimator != null)
         {
-            panelAnimator.Show();
-            audioManager.SelectSource(sourceData);
-            panelAnimator.transform.SetParent(transform);
-            panelAnimator.transform.localPosition = new Vector3(-1.5f, 0.15f, 0f);
-            panelAnimator.transform.localRotation = Quaternion.identity;
+            panelAnimator.Show(panelAnchor);
         }
 
         this.grabPoint = grabPoint;

@@ -8,6 +8,10 @@ public class InputManager : MonoBehaviour
 {
     public static InputManager Instance;
 
+    [SerializeField] private Transform grabPoint;
+
+    private AudioSphereManager currentTarget;
+
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -21,54 +25,41 @@ public class InputManager : MonoBehaviour
         Debug.Log("InputManager initialized.");
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    private AudioSphereManager currentTarget;
-    [SerializeField] private Transform grabPoint;
-
     private void Update()
     {
+        AudioSphereManager newTarget = null;
+
         Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
 
-        RaycastHit hit;
-
-        // Remove previous target
-        if (currentTarget != null)
+        if (Physics.Raycast(ray, out RaycastHit hit))
         {
-            currentTarget.SetTargeted(false);
-            currentTarget = null;
+            newTarget = hit.collider.GetComponent<AudioSphereManager>();
         }
 
-        // Check what the ray is hitting
-        if (Physics.Raycast(ray, out hit))
+        // Only update target when it actually changes
+        if (newTarget != currentTarget)
         {
-            AudioSphereManager sphere =
-                hit.collider.GetComponent<AudioSphereManager>();
+            if (currentTarget != null)
+                currentTarget.SetTargeted(false);
 
-            if (sphere != null)
-            {
-                currentTarget = sphere;
+            currentTarget = newTarget;
+
+            if (currentTarget != null)
                 currentTarget.SetTargeted(true);
+        }
 
-                if (Input.GetMouseButtonDown(0))
-                {
-                    InteractionManager.Instance.SelectSphere(currentTarget);
-                }
+        // Grab (Desktop = Left Mouse Button)
+        if (currentTarget != null && Input.GetMouseButtonDown(0))
+        {
+            currentTarget.Grab(grabPoint);
+        }
 
-                if (Input.GetKeyDown(KeyCode.G))
-                {
-                    currentTarget.Grab(grabPoint);
-                }
-
-                if (Input.GetKeyDown(KeyCode.R))
-                {
-                    currentTarget.Release();
-                }
+        // Release (Desktop = Mouse Button Release)
+        if (Input.GetMouseButtonUp(0))
+        {
+            if (currentTarget != null)
+            {
+                currentTarget.Release();
             }
         }
     }
