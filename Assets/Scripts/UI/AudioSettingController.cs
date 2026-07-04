@@ -20,16 +20,16 @@ public class AudioSettingController : MonoBehaviour
                 audioManager.SetVolume(value);
                 break;
 
-            case AudioParameter.Bass:
-                audioManager.SetBass(value);
-                break;
-
-            case AudioParameter.Treble:
-                audioManager.SetTreble(value);
-                break;
-
             case AudioParameter.Pitch:
-            audioManager.SetPitch(value);
+                audioManager.SetPitch(value);
+                break;
+
+            case AudioParameter.StereoPan:
+                audioManager.SetStereoPan(value);
+                break;
+
+            case AudioParameter.SpatialBlend:
+                audioManager.SetSpatialBlend(value);
             break;
         }
     }

@@ -119,7 +119,7 @@ public class AudioSphereVisuals : MonoBehaviour
     }
 
     // Bass -> Glow Strength
-    public void SetBass(float value)
+    public void SetPitch(float value)
     {
         float intensity = Mathf.Lerp(0.5f, 3f, value);
 
@@ -129,8 +129,8 @@ public class AudioSphereVisuals : MonoBehaviour
             Color.cyan * intensity);
     }
 
-    // Treble -> Shell Emission
-    public void SetTreble(float value)
+    // Stereo Pan -> Shell Emission
+    public void SetStereoPan(float value)
     {
         float intensity = Mathf.Lerp(1f, 2.5f, value);
 
@@ -140,8 +140,8 @@ public class AudioSphereVisuals : MonoBehaviour
             new Color(0.85f, 0.95f, 1f) * intensity);
     }
 
-    // Pitch -> Rotation Speed
-    public void SetPitch(float value)
+    // Spatial Blend -> Rotation Speed
+    public void SetSpatialBlend(float value)
     {
         currentRotationSpeed = Mathf.Lerp(
             8f,

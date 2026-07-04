@@ -13,13 +13,13 @@ public class AudioManager : MonoBehaviour
     public float volume = 0.8f;
 
     [Range(0f, 1f)]
-    public float bass = 0.5f;
+    public float pitch = 0.5f;
 
     [Range(0f, 1f)]
-    public float treble = 0.6f;
+    public float stereoPan = 0.6f;
 
     [Range(0f, 1f)]
-    public float pitch = 0.7f;
+    public float spatialBlend = 0.7f;
 
     private void Start()
     {
@@ -66,36 +66,6 @@ public class AudioManager : MonoBehaviour
         Debug.Log($"Volume = {value:F2}");
     }
 
-    public void SetBass(float value)
-    {
-        if (currentSource == null)
-            return;
-
-        currentSource.bass = value;
-
-        if (currentVisuals != null)
-        {
-            currentVisuals.SetBass(value);
-        }
-
-        Debug.Log($"Bass = {value:F2}");
-    }
-
-    public void SetTreble(float value)
-    {
-        if (currentSource == null)
-            return;
-
-        currentSource.treble = value;
-
-        if (currentVisuals != null)
-        {
-            currentVisuals.SetTreble(value);
-        }
-
-        Debug.Log($"Treble = {value:F2}");
-    }
-
     public void SetPitch(float value)
     {
         if (currentSource == null)
@@ -108,11 +78,41 @@ public class AudioManager : MonoBehaviour
             currentVisuals.SetPitch(value);
         }
 
-        if (currentSource.audioSource != null)
+        Debug.Log($"Pitch = {value:F2}");
+    }
+
+    public void SetStereoPan(float value)
+    {
+        if (currentSource == null)
+            return;
+
+        currentSource.stereoPan = value;
+
+        if (currentVisuals != null)
         {
-            currentSource.audioSource.pitch = value;
+            currentVisuals.SetStereoPan(value);
         }
 
-        Debug.Log($"Pitch = {value:F2}");
+        Debug.Log($"Stereo Pan = {value:F2}");
+    }
+
+    public void SetSpatialBlend(float value)
+    {
+        if (currentSource == null)
+            return;
+
+        currentSource.spatialBlend = value;
+
+        if (currentVisuals != null)
+        {
+            currentVisuals.SetSpatialBlend(value);
+        }
+
+        if (currentSource.audioSource != null)
+        {
+            currentSource.audioSource.spatialBlend = value;
+        }
+
+        Debug.Log($"Spatial Blend = {value:F2}");
     }
 }

@@ -10,9 +10,9 @@ public class PanelUIManager : MonoBehaviour
 
     [Header("Sliders")]
     [SerializeField] private Slider volumeSlider;
-    [SerializeField] private Slider bassSlider;
-    [SerializeField] private Slider trebleSlider;
     [SerializeField] private Slider pitchSlider;
+    [SerializeField] private Slider stereoPanSlider;
+    [SerializeField] private Slider spatialBlendSlider;
 
     public void UpdatePanel(AudioSourceData source)
     {
@@ -23,8 +23,8 @@ public class PanelUIManager : MonoBehaviour
         connectionStatus.text = "Connected";
 
         volumeSlider.SetValueWithoutNotify(source.volume);
-        bassSlider.SetValueWithoutNotify(source.bass);
-        trebleSlider.SetValueWithoutNotify(source.treble);
         pitchSlider.SetValueWithoutNotify(source.pitch);
+        stereoPanSlider.SetValueWithoutNotify(source.stereoPan);
+        spatialBlendSlider.SetValueWithoutNotify(source.spatialBlend);
     }
 }

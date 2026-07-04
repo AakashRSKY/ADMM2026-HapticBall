@@ -39,11 +39,14 @@ public class AudioControlPanelAnimator : MonoBehaviour
                 followTarget.position +
                 followTarget.TransformDirection(panelOffset);*/
             
-            transform.position =
+            /*transform.position =
                 followTarget.position
                 + followTarget.right * -0.80f
                 + followTarget.up * 0.4f
-                + followTarget.forward * -1.75f;
+                + followTarget.forward * -1.75f;*/
+            
+            transform.position = followTarget.position;
+            transform.rotation = followTarget.rotation;
 
             transform.LookAt(Camera.main.transform);
             transform.Rotate(0f, 180f, 0f);
