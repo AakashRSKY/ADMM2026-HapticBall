@@ -1,9 +1,5 @@
 using UnityEngine;
 
-/// <summary>
-/// Converts device-specific input (mouse, keyboard, hand tracking)
-/// into generic interaction events used by the application.
-/// </summary>
 public class InputManager : MonoBehaviour
 {
     public static InputManager Instance;
@@ -36,7 +32,7 @@ public class InputManager : MonoBehaviour
             newTarget = hit.collider.GetComponent<AudioSphereManager>();
         }
 
-        // Only update target when it actually changes
+        // Update hover state only when the target changes
         if (newTarget != currentTarget)
         {
             if (currentTarget != null)
@@ -48,19 +44,18 @@ public class InputManager : MonoBehaviour
                 currentTarget.SetTargeted(true);
         }
 
-        // Grab (Desktop = Left Mouse Button)
-        if (currentTarget != null && Input.GetMouseButtonDown(0))
+        // Grab with G
+        if (currentTarget != null && Input.GetKeyDown(KeyCode.G))
         {
             currentTarget.Grab(grabPoint);
         }
 
-        // Release (Desktop = Mouse Button Release)
-        if (Input.GetMouseButtonUp(0))
+        // Release with R
+        if (currentTarget != null &&
+            currentTarget.IsGrabbed() &&
+            Input.GetKeyDown(KeyCode.R))
         {
-            if (currentTarget != null)
-            {
-                currentTarget.Release();
-            }
+            currentTarget.Release();
         }
     }
 }

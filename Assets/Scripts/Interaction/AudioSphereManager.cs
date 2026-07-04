@@ -18,6 +18,12 @@ public class AudioSphereManager : MonoBehaviour
     private Quaternion originalRotation;
     private InteractionManager interactionManager;
 
+    private Vector3 originalScale;
+
+    [Header("Scale")]
+    [SerializeField] private float idleScaleMultiplier = 3.5f;
+    [SerializeField] private float scaleSmoothSpeed = 8f;
+
     private bool returningHome;
 
     [Header("UI")]
@@ -41,14 +47,17 @@ public class AudioSphereManager : MonoBehaviour
     {
         originalPosition = transform.position;
         originalRotation = transform.rotation;
+
+        originalScale = transform.localScale;
+
+        transform.localScale = originalScale * idleScaleMultiplier;
     }
 
     private void Update()
     {
+        // Move while grabbed
         if (currentState == InteractionState.Grabbed && grabPoint != null)
         {
-            Debug.Log(Vector3.Distance(transform.position, grabPoint.position));
-
             transform.position = Vector3.SmoothDamp(
                 transform.position,
                 grabPoint.position,
@@ -56,6 +65,7 @@ public class AudioSphereManager : MonoBehaviour
                 smoothTime);
         }
 
+        // Return home
         if (returningHome)
         {
             transform.position = Vector3.SmoothDamp(
@@ -74,6 +84,17 @@ public class AudioSphereManager : MonoBehaviour
                 returningHome = false;
             }
         }
+
+        // Scale behaviour
+        Vector3 targetScale =
+            currentState == InteractionState.Grabbed
+            ? originalScale
+            : originalScale * idleScaleMultiplier;
+
+        transform.localScale = Vector3.Lerp(
+            transform.localScale,
+            targetScale,
+            Time.deltaTime * scaleSmoothSpeed);
     }
 
     public void ReturnHome()
@@ -112,16 +133,6 @@ public class AudioSphereManager : MonoBehaviour
             InteractionState.Targeted :
             InteractionState.Idle);
     }
-
-    /*
-    public void Select()
-    {
-        ChangeState(InteractionState.Selected);
-        interactionManager.SetCurrentSelectedOrb(this);
-
-        Debug.Log($"{gameObject.name} selected.");
-    }
-    */
 
     public bool IsGrabbed()
     {
