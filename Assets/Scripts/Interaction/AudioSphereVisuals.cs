@@ -11,14 +11,15 @@ public class AudioSphereVisuals : MonoBehaviour
     [SerializeField] private Transform shell;
     [SerializeField] private float baseRotationSpeed = 20f;
 
-    [Header("Interaction States")]
+    /*[Header("Interaction States")]
     [SerializeField] private float idleRotationMultiplier = 1.0f;
     [SerializeField] private float targetedRotationMultiplier = 0.85f;
-    [SerializeField] private float grabbedRotationMultiplier = 0.55f;
+    [SerializeField] private float grabbedRotationMultiplier = 0.55f;*/
 
     private Material coreMaterial;
     private Material shellMaterial;
     private Material glowMaterial;
+    private AudioOrbAnimator orbAnimator;
 
     private float currentRotationSpeed;
     private float stateRotationMultiplier = 1f;
@@ -30,6 +31,7 @@ public class AudioSphereVisuals : MonoBehaviour
         coreMaterial = coreRenderer.material;
         shellMaterial = shellRenderer.material;
         glowMaterial = glowRenderer.material;
+        orbAnimator = GetComponent<AudioOrbAnimator>();
 
         currentRotationSpeed = baseRotationSpeed;
 
@@ -60,31 +62,42 @@ public class AudioSphereVisuals : MonoBehaviour
         {
             case InteractionState.Idle:
 
-                stateRotationMultiplier = idleRotationMultiplier;
+                stateRotationMultiplier = 16.0f;
+
+                if (orbAnimator != null)
+                    orbAnimator.SetSpeedMultiplier(16.0f);
 
                 break;
 
             case InteractionState.Targeted:
 
-                stateRotationMultiplier = targetedRotationMultiplier;
+                stateRotationMultiplier = 5.0f;
+
+                if (orbAnimator != null)
+                    orbAnimator.SetSpeedMultiplier(5.0f);
 
                 break;
 
             case InteractionState.Grabbed:
 
-                stateRotationMultiplier = grabbedRotationMultiplier;
+                stateRotationMultiplier = 0.45f;
+
+                if (orbAnimator != null)
+                    orbAnimator.SetSpeedMultiplier(0.45f);
 
                 break;
 
             case InteractionState.ForceFeedback:
 
-                stateRotationMultiplier = grabbedRotationMultiplier;
+                if (orbAnimator != null)
+                    orbAnimator.SetSpeedMultiplier(0.45f);
 
                 break;
 
             case InteractionState.Releasing:
 
-                stateRotationMultiplier = targetedRotationMultiplier;
+                if (orbAnimator != null)
+                    orbAnimator.SetSpeedMultiplier(5.0f);
 
                 break;
         }
