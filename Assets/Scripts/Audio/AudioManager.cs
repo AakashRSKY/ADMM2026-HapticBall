@@ -3,7 +3,7 @@ using UnityEngine;
 public class AudioManager : MonoBehaviour
 {
     [Header("Audio Source")]
-    [SerializeField] private AudioSource roomSpeaker;
+    [SerializeField] private AudioSource audioSource;
     [SerializeField] private PanelUIManager panelUI;
     private AudioSourceData currentSource;
     private AudioSphereVisuals currentVisuals;
@@ -23,9 +23,9 @@ public class AudioManager : MonoBehaviour
 
     private void Start()
     {
-        if (roomSpeaker != null)
+        if (audioSource != null)
         {
-            roomSpeaker.volume = volume;
+            audioSource.volume = volume;
         }
     }
 
@@ -48,9 +48,15 @@ public class AudioManager : MonoBehaviour
 
     public void SetVolume(float value)
     {
-        if (currentSource == null)
-            return;
+        Debug.Log("SetVolume called");
 
+        if (currentSource == null)
+        {
+            Debug.LogError("CurrentSource is NULL");
+            return;
+        }
+
+        Debug.Log("Current Source = " + currentSource.deviceName);
         currentSource.volume = value;
 
         if (currentSource.audioSource != null)

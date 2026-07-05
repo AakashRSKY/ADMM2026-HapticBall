@@ -146,6 +146,7 @@ public class AudioSphereManager : MonoBehaviour
 
         ChangeState(InteractionState.Grabbed);
         interactionManager.SetCurrentGrabbedOrb(this);
+        audioManager.SelectSource(sourceData);
 
         if (panelAnimator != null)
         {

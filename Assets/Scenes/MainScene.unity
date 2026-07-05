@@ -549,7 +549,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 166683288}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 35221f20d7651aa4f98f5319b603f385, type: 3}
   m_Name: 
@@ -1173,6 +1173,7 @@ MonoBehaviour:
   pitchSlider: {fileID: 931849370}
   stereoPanSlider: {fileID: 0}
   spatialBlendSlider: {fileID: 0}
+  audioManager: {fileID: 0}
 --- !u!114 &242376545
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2270,7 +2271,6 @@ GameObject:
   - component: {fileID: 534008703}
   - component: {fileID: 534008706}
   - component: {fileID: 534008705}
-  - component: {fileID: 534008704}
   m_Layer: 5
   m_Name: SettingRow_Equalizer
   m_TagString: Untagged
@@ -2298,21 +2298,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 70}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &534008704
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 534008702}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 35221f20d7651aa4f98f5319b603f385, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AudioSettingController
-  slider: {fileID: 0}
-  audioManager: {fileID: 1845474807}
-  parameter: 3
 --- !u!114 &534008705
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2412,10 +2397,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_HighlightedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 0.39215687}
+    m_PressedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+    m_SelectedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+    m_DisabledColor: {r: 0.49056602, g: 0.46511212, b: 0.46511212, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -2533,10 +2518,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_HighlightedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 0.39215687}
+    m_PressedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+    m_SelectedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+    m_DisabledColor: {r: 0.4919455, g: 0.51520306, b: 0.5188679, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -4139,6 +4124,7 @@ MonoBehaviour:
   pitchSlider: {fileID: 124366467}
   stereoPanSlider: {fileID: 89006206}
   spatialBlendSlider: {fileID: 1806392892}
+  audioManager: {fileID: 1845474807}
 --- !u!114 &952654266
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4857,7 +4843,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1034826908}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 35221f20d7651aa4f98f5319b603f385, type: 3}
   m_Name: 
@@ -5912,7 +5898,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1342825373}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 35221f20d7651aa4f98f5319b603f385, type: 3}
   m_Name: 
@@ -7159,10 +7145,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_HighlightedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 0.39215687}
+    m_PressedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+    m_SelectedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+    m_DisabledColor: {r: 0.46257564, g: 0.5112051, b: 0.5188679, a: 0.9019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -8110,8 +8096,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b8dff1f8ba9f0e14d99c10bed9e5f72f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  roomSpeaker: {fileID: 1630597377}
-  panelUI: {fileID: 0}
+  audioSource: {fileID: 1630597377}
+  panelUI: {fileID: 952654265}
   volume: 0.8
   pitch: 0.7
   stereoPan: 0.6
@@ -8432,7 +8418,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1986273214}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 35221f20d7651aa4f98f5319b603f385, type: 3}
   m_Name: 
