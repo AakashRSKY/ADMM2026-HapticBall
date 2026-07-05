@@ -13,7 +13,6 @@ public class AudioSourceData : MonoBehaviour
 
     [Header("Audio")]
     public AudioSource audioSource;
-    public AudioSphereVisuals visuals;
 
     [Header("Equalizer")]
     public bool bassEnabled;

@@ -8,7 +8,6 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioSource audioSource;
     [SerializeField] private PanelUIManager panelUI;
     private AudioSourceData currentSource;
-    private AudioSphereVisuals currentVisuals;
 
     [Header("Equalizer")]
     [SerializeField] private AudioMixer masterMixer;
@@ -24,10 +23,6 @@ public class AudioManager : MonoBehaviour
     private AudioSourceData[] allSources;
     [SerializeField] private Button muteButton;
     [SerializeField] private Button soloButton;
-
-    /*private bool bassEnabled = false;
-    private bool midEnabled = false;
-    private bool trebleEnabled = false;*/
     
     [Header("Current Audio Settings")]
     [Range(0f, 1f)]
@@ -60,7 +55,6 @@ public class AudioManager : MonoBehaviour
     public void SelectSource(AudioSourceData source)
     {
         currentSource = source;
-        currentVisuals = source.visuals;
 
         if (panelUI != null)
             panelUI.UpdatePanel(source);
@@ -113,11 +107,6 @@ public class AudioManager : MonoBehaviour
             currentSource.audioSource.volume = value;
         }
 
-        if (currentVisuals != null)
-        {
-            currentVisuals.SetVolume(value);
-        }
-
         Debug.Log($"Volume = {value:F2}");
     }
 
@@ -131,11 +120,6 @@ public class AudioManager : MonoBehaviour
         if (currentSource.audioSource != null)
         {
             currentSource.audioSource.pitch = value;
-        }
-
-        if (currentVisuals != null)
-        {
-            currentVisuals.SetPitch(value);
         }
 
         Debug.Log($"Pitch = {value:F2}");
@@ -153,11 +137,6 @@ public class AudioManager : MonoBehaviour
             currentSource.audioSource.panStereo = value;
         }
 
-        if (currentVisuals != null)
-        {
-            currentVisuals.SetStereoPan(value);
-        }
-
         Debug.Log($"Stereo Pan = {value:F2}");
     }
 
@@ -167,11 +146,6 @@ public class AudioManager : MonoBehaviour
             return;
 
         currentSource.spatialBlend = value;
-
-        if (currentVisuals != null)
-        {
-            currentVisuals.SetSpatialBlend(value);
-        }
 
         if (currentSource.audioSource != null)
         {
