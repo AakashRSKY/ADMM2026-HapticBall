@@ -8133,6 +8133,9 @@ MonoBehaviour:
   audioSource: {fileID: 1630597377}
   panelUI: {fileID: 952654265}
   masterMixer: {fileID: 24100000, guid: d9e6f3f8213e9b04ba1f5372a006cbb2, type: 2}
+  bassButton: {fileID: 1640429857}
+  midButton: {fileID: 565942389}
+  trebleButton: {fileID: 554649219}
   volume: 0.8
   pitch: 0.7
   stereoPan: 0.6

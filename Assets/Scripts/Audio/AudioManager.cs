@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Audio;
+using UnityEngine.UI;
 
 public class AudioManager : MonoBehaviour
 {
@@ -11,6 +12,14 @@ public class AudioManager : MonoBehaviour
 
     [Header("Equalizer")]
     [SerializeField] private AudioMixer masterMixer;
+    [SerializeField] private Button bassButton;
+    [SerializeField] private Button midButton;
+    [SerializeField] private Button trebleButton;
+    private readonly Color eqOnColor = Color.cyan;
+    private readonly Color eqOffColor = Color.white;
+
+    private readonly Color eqOnTextColor = Color.white;
+    private readonly Color eqOffTextColor = Color.black;
 
     private bool bassEnabled = false;
     private bool midEnabled = false;
@@ -35,6 +44,10 @@ public class AudioManager : MonoBehaviour
         {
             audioSource.volume = volume;
         }
+
+        UpdateEQButton(bassButton, false);
+        UpdateEQButton(midButton, false);
+        UpdateEQButton(trebleButton, false);
     }
 
     /*public void SelectSource(AudioSourceData source)
@@ -154,6 +167,8 @@ public class AudioManager : MonoBehaviour
         bassEnabled = !bassEnabled;
         masterMixer.SetFloat("BassGain", bassEnabled ? 2.0f : 1.0f);
 
+        UpdateEQButton(bassButton, bassEnabled);
+
         Debug.Log($"Bass {(bassEnabled ? "ON" : "OFF")}");
     }
 
@@ -161,6 +176,8 @@ public class AudioManager : MonoBehaviour
     {
         midEnabled = !midEnabled;
         masterMixer.SetFloat("MidGain", midEnabled ? 2.0f : 1.0f);
+
+        UpdateEQButton(midButton, midEnabled);
 
         Debug.Log($"Mid {(midEnabled ? "ON" : "OFF")}");
     }
@@ -170,6 +187,20 @@ public class AudioManager : MonoBehaviour
         trebleEnabled = !trebleEnabled;
         masterMixer.SetFloat("TrebleGain", trebleEnabled ? 2.0f : 1.0f);
 
+        UpdateEQButton(trebleButton, trebleEnabled);
+
         Debug.Log($"Treble {(trebleEnabled ? "ON" : "OFF")}");
+    }
+
+    private void UpdateEQButton(Button button, bool enabled)
+    {
+        Image image = button.GetComponent<Image>();
+        TMPro.TMP_Text text = button.GetComponentInChildren<TMPro.TMP_Text>();
+
+        if (image != null)
+            image.color = enabled ? eqOnColor : eqOffColor;
+
+        if (text != null)
+            text.color = enabled ? eqOnTextColor : eqOffTextColor;
     }
 }
