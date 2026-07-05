@@ -1,4 +1,5 @@
 using UnityEngine;
+using TMPro;
 
 public class AudioSphereManager : MonoBehaviour
 {
@@ -9,6 +10,9 @@ public class AudioSphereManager : MonoBehaviour
 
     [SerializeField] private AudioSourceData sourceData;
     [SerializeField] private Transform panelAnchor;
+
+    [SerializeField] private GameObject nameCanvas;
+    [SerializeField] private TMP_Text nameLabel;
     
     [Header("Managers")]
     [SerializeField] private AudioManager audioManager;
@@ -51,6 +55,11 @@ public class AudioSphereManager : MonoBehaviour
         originalScale = transform.localScale;
 
         transform.localScale = originalScale * idleScaleMultiplier;
+
+        if (sourceData != null)
+        {
+            nameLabel.text = sourceData.deviceName;
+        }
     }
 
     private void Update()
@@ -128,6 +137,9 @@ public class AudioSphereManager : MonoBehaviour
     {
         if (currentState == InteractionState.Grabbed)
             return;
+        
+        if (nameCanvas != null)
+        nameCanvas.SetActive(targeted);
 
         ChangeState(targeted ?
             InteractionState.Targeted :
@@ -153,6 +165,9 @@ public class AudioSphereManager : MonoBehaviour
             panelAnimator.Show(panelAnchor);
         }
 
+        if (nameCanvas != null)
+        nameCanvas.SetActive(false);
+
         this.grabPoint = grabPoint;
 
         Debug.Log("GrabPoint = " + (grabPoint != null ? grabPoint.name : "NULL"));
@@ -162,6 +177,9 @@ public class AudioSphereManager : MonoBehaviour
     {
         if (currentState != InteractionState.Grabbed)
             return;
+        
+        if (nameCanvas != null)
+        nameCanvas.SetActive(false);
 
         ReturnHome();
     }

@@ -276,6 +276,8 @@ MonoBehaviour:
   glowRenderer: {fileID: 1141042791}
   sourceData: {fileID: 1630597378}
   panelAnchor: {fileID: 0}
+  nameCanvas: {fileID: 0}
+  nameLabel: {fileID: 0}
   audioManager: {fileID: 1845474807}
   idleScaleMultiplier: 1.7
   scaleSmoothSpeed: 8
@@ -447,6 +449,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: 7181d376fca2503408c73b08168eabb6, type: 2}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+      propertyPath: nameLabel
+      value: 
+      objectReference: {fileID: 91279317}
+    - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+      propertyPath: nameCanvas
+      value: 
+      objectReference: {fileID: 91279318}
+    - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: sourceData
       value: 
       objectReference: {fileID: 1759928114}
@@ -460,7 +470,7 @@ PrefabInstance:
       objectReference: {fileID: 952654263}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: idleScaleMultiplier
-      value: 1
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 588960991762057814, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -579,6 +589,22 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+--- !u!114 &91279317 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4747075652076455915, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+  m_PrefabInstance: {fileID: 91279316}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!1 &91279318 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6666906802533743417, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+  m_PrefabInstance: {fileID: 91279316}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &124366466
 GameObject:
   m_ObjectHideFlags: 0
@@ -1214,6 +1240,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: d08af2b7b2bca2b44a5c826946cb9464, type: 2}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+      propertyPath: nameLabel
+      value: 
+      objectReference: {fileID: 229233911}
+    - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+      propertyPath: nameCanvas
+      value: 
+      objectReference: {fileID: 229233912}
+    - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: sourceData
       value: 
       objectReference: {fileID: 1641122094}
@@ -1227,7 +1261,7 @@ PrefabInstance:
       objectReference: {fileID: 952654263}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: idleScaleMultiplier
-      value: 1
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 588960991762057814, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -1346,6 +1380,22 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+--- !u!114 &229233911 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4747075652076455915, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+  m_PrefabInstance: {fileID: 229233910}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!1 &229233912 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6666906802533743417, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+  m_PrefabInstance: {fileID: 229233910}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &242376538
 GameObject:
   m_ObjectHideFlags: 0
@@ -1960,6 +2010,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: 9a44df55306a54f45917bccfea95e2cb, type: 2}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+      propertyPath: nameLabel
+      value: 
+      objectReference: {fileID: 325328202}
+    - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+      propertyPath: nameCanvas
+      value: 
+      objectReference: {fileID: 325328203}
+    - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: sourceData
       value: 
       objectReference: {fileID: 675759533}
@@ -1973,7 +2031,7 @@ PrefabInstance:
       objectReference: {fileID: 952654263}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: idleScaleMultiplier
-      value: 1
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 588960991762057814, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -2092,6 +2150,22 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+--- !u!114 &325328202 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4747075652076455915, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+  m_PrefabInstance: {fileID: 325328201}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!1 &325328203 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6666906802533743417, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+  m_PrefabInstance: {fileID: 325328201}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &344492427
 GameObject:
   m_ObjectHideFlags: 0
@@ -2879,6 +2953,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: d54c48a24ef44c54a892f9dbf77cf19d, type: 2}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+      propertyPath: nameLabel
+      value: 
+      objectReference: {fileID: 496974662}
+    - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+      propertyPath: nameCanvas
+      value: 
+      objectReference: {fileID: 496974663}
+    - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: sourceData
       value: 
       objectReference: {fileID: 2109921589}
@@ -2892,7 +2974,7 @@ PrefabInstance:
       objectReference: {fileID: 952654263}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: idleScaleMultiplier
-      value: 1
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 588960991762057814, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -3011,6 +3093,22 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+--- !u!114 &496974662 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4747075652076455915, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+  m_PrefabInstance: {fileID: 496974661}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!1 &496974663 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6666906802533743417, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+  m_PrefabInstance: {fileID: 496974661}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &534008702
 GameObject:
   m_ObjectHideFlags: 0
@@ -4477,6 +4575,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: 13a5c3fa5e90b164e8247ff750c3360e, type: 2}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+      propertyPath: nameLabel
+      value: 
+      objectReference: {fileID: 752306852}
+    - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+      propertyPath: nameCanvas
+      value: 
+      objectReference: {fileID: 752306853}
+    - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: sourceData
       value: 
       objectReference: {fileID: 481374229}
@@ -4490,7 +4596,7 @@ PrefabInstance:
       objectReference: {fileID: 952654263}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: idleScaleMultiplier
-      value: 1
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 588960991762057814, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -4609,6 +4715,22 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+--- !u!114 &752306852 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4747075652076455915, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+  m_PrefabInstance: {fileID: 752306851}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!1 &752306853 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6666906802533743417, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+  m_PrefabInstance: {fileID: 752306851}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &796088196
 GameObject:
   m_ObjectHideFlags: 0
@@ -6952,6 +7074,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: 9de7630b6f2ba1a44b3a3b6fc8ca7a13, type: 2}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+      propertyPath: nameLabel
+      value: 
+      objectReference: {fileID: 1353280975}
+    - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+      propertyPath: nameCanvas
+      value: 
+      objectReference: {fileID: 1353280976}
+    - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: sourceData
       value: 
       objectReference: {fileID: 560898942}
@@ -6965,7 +7095,7 @@ PrefabInstance:
       objectReference: {fileID: 952654263}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: idleScaleMultiplier
-      value: 1
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 588960991762057814, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -7084,6 +7214,22 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+--- !u!114 &1353280975 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4747075652076455915, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+  m_PrefabInstance: {fileID: 1353280974}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!1 &1353280976 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6666906802533743417, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+  m_PrefabInstance: {fileID: 1353280974}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1396025304
 GameObject:
   m_ObjectHideFlags: 0
@@ -7608,6 +7754,14 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+      propertyPath: nameLabel
+      value: 
+      objectReference: {fileID: 1551030086}
+    - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+      propertyPath: nameCanvas
+      value: 
+      objectReference: {fileID: 1551030087}
+    - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: sourceData
       value: 
       objectReference: {fileID: 1630597378}
@@ -7621,7 +7775,7 @@ PrefabInstance:
       objectReference: {fileID: 952654263}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: idleScaleMultiplier
-      value: 1
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 3922014492542287466, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -7684,6 +7838,22 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+--- !u!114 &1551030086 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4747075652076455915, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+  m_PrefabInstance: {fileID: 1551030085}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!1 &1551030087 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6666906802533743417, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
+  m_PrefabInstance: {fileID: 1551030085}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1573746212
 GameObject:
   m_ObjectHideFlags: 0
@@ -8302,7 +8472,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f49f487afa9ca8642926da180b482cf4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioSourceData
-  deviceName: Melody
+  deviceName: Violin
   volume: 0.8
   pitch: 1
   stereoPan: 0.6
@@ -8490,7 +8660,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f49f487afa9ca8642926da180b482cf4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioSourceData
-  deviceName: Violin
+  deviceName: Viola
   volume: 0.8
   pitch: 1
   stereoPan: 0.6
