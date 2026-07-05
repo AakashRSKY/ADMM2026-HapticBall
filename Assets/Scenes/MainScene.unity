@@ -470,7 +470,7 @@ PrefabInstance:
       objectReference: {fileID: 952654263}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: idleScaleMultiplier
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 588960991762057814, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -1261,7 +1261,7 @@ PrefabInstance:
       objectReference: {fileID: 952654263}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: idleScaleMultiplier
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 588960991762057814, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -2031,7 +2031,7 @@ PrefabInstance:
       objectReference: {fileID: 952654263}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: idleScaleMultiplier
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 588960991762057814, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -2370,7 +2370,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.15686275, g: 0.21568628, b: 0.29411766, a: 0.47058824}
+  m_Color: {r: 0.15686275, g: 0.21568628, b: 0.29411766, a: 0.972549}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2579,7 +2579,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: -125, y: 147}
+  m_AnchoredPosition: {x: -125, y: 189.5}
   m_SizeDelta: {x: 250, y: 2}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &420682735
@@ -2654,7 +2654,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: -124.49997, y: 9.6}
+  m_AnchoredPosition: {x: -124.49997, y: 53}
   m_SizeDelta: {x: 250, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &444422168
@@ -2694,8 +2694,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -2976,7 +2976,7 @@ PrefabInstance:
       objectReference: {fileID: 952654263}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: idleScaleMultiplier
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 588960991762057814, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -3450,7 +3450,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -155, y: 76.4}
+  m_AnchoredPosition: {x: 72, y: 165}
   m_SizeDelta: {x: 50, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &560898940
@@ -4627,7 +4627,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 2091717361}
   m_Father: {fileID: 1910223404}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &735694683
@@ -4737,7 +4738,7 @@ PrefabInstance:
       objectReference: {fileID: 952654263}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: idleScaleMultiplier
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 588960991762057814, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -5780,13 +5781,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 18
-  m_fontSizeBase: 18
+  m_fontSize: 16
+  m_fontSizeBase: 16
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -6740,13 +6741,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 18
-  m_fontSizeBase: 18
+  m_fontSize: 16
+  m_fontSizeBase: 16
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -7236,7 +7237,7 @@ PrefabInstance:
       objectReference: {fileID: 952654263}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: idleScaleMultiplier
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 588960991762057814, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -7482,7 +7483,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -155, y: 118}
+  m_AnchoredPosition: {x: -43, y: 165}
   m_SizeDelta: {x: 50, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1455743364
@@ -8049,7 +8050,7 @@ PrefabInstance:
       objectReference: {fileID: 952654263}
     - target: {fileID: 247340908055805169, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: idleScaleMultiplier
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3922014492542287466, guid: 96e946971a6e078448a4aa348cea6215, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -8551,13 +8552,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 18
-  m_fontSizeBase: 18
+  m_fontSize: 16
+  m_fontSizeBase: 16
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -10573,7 +10574,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -10656,6 +10657,58 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: -20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &2091717360
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2091717361}
+  - component: {fileID: 2091717362}
+  m_Layer: 0
+  m_Name: OrbPositionManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2091717361
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2091717360}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 735694682}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2091717362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2091717360}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 430d4dc49d68a9644ad3d2b05c5cbbcf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OrbPositionManager
+  randomizePositions: 1
+  minDistance: 5
+  maxDistance: 10
+  minAngle: -45
+  maxAngle: 45
+  randomAngleOffset: 5
+  minHeight: 1.2
+  maxHeight: 1.8
 --- !u!1 &2096525983
 GameObject:
   m_ObjectHideFlags: 0
@@ -10748,7 +10801,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
