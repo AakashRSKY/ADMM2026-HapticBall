@@ -29,7 +29,7 @@ public class AudioManager : MonoBehaviour
         }
     }
 
-    public void SelectSource(AudioSourceData source)
+    /*public void SelectSource(AudioSourceData source)
     {
         currentSource = source;
         currentVisuals = source.visuals;
@@ -44,6 +44,15 @@ public class AudioManager : MonoBehaviour
         }
 
         Debug.Log("Selected: " + currentSource.deviceName);
+    }*/
+
+    public void SelectSource(AudioSourceData source)
+    {
+        Debug.Log("ENTERED SelectSource");
+
+        currentSource = source;
+
+        Debug.Log(currentSource.deviceName);
     }
 
     public void SetVolume(float value)
