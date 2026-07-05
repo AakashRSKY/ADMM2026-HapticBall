@@ -1375,8 +1375,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioControlPanelAnimator
   smoothTime: 0.12
-  followSpeed: 12
-  rotationSpeed: 12
 --- !u!114 &242376544
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4473,8 +4471,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioControlPanelAnimator
   smoothTime: 0.12
-  followSpeed: 12
-  rotationSpeed: 12
 --- !u!114 &952654264
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7473,6 +7469,9 @@ MonoBehaviour:
   spatialBlend: 0.7
   audioSource: {fileID: 1630597377}
   visuals: {fileID: 1048989362}
+  bassEnabled: 0
+  midEnabled: 0
+  trebleEnabled: 0
 --- !u!1 &1640429855
 GameObject:
   m_ObjectHideFlags: 0
@@ -7658,6 +7657,9 @@ MonoBehaviour:
   spatialBlend: 0.7
   audioSource: {fileID: 1641122095}
   visuals: {fileID: 1190475597}
+  bassEnabled: 0
+  midEnabled: 0
+  trebleEnabled: 0
 --- !u!82 &1641122095
 AudioSource:
   m_ObjectHideFlags: 0

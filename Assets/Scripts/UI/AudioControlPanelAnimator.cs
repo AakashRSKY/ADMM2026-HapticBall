@@ -3,8 +3,8 @@ using UnityEngine;
 public class AudioControlPanelAnimator : MonoBehaviour
 {
     [SerializeField] private float smoothTime = 0.15f;
-    [SerializeField] private float followSpeed = 12f;
-    [SerializeField] private float rotationSpeed = 12f;
+    /*[SerializeField] private float followSpeed = 12f;
+    [SerializeField] private float rotationSpeed = 12f;*/
     /*[SerializeField]
     private Vector3 panelOffset = new Vector3(-0.8f, 0.4f, -1.75f);*/
 

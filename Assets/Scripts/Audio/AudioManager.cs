@@ -21,9 +21,9 @@ public class AudioManager : MonoBehaviour
     private readonly Color eqOnTextColor = Color.white;
     private readonly Color eqOffTextColor = Color.black;
 
-    private bool bassEnabled = false;
+    /*private bool bassEnabled = false;
     private bool midEnabled = false;
-    private bool trebleEnabled = false;
+    private bool trebleEnabled = false;*/
     
     [Header("Current Audio Settings")]
     [Range(0f, 1f)]
@@ -53,7 +53,7 @@ public class AudioManager : MonoBehaviour
     public void SelectSource(AudioSourceData source)
     {
         currentSource = source;
-        /*currentVisuals = source.visuals;*/
+        currentVisuals = source.visuals;
 
         if (panelUI != null)
             panelUI.UpdatePanel(source);
@@ -62,7 +62,19 @@ public class AudioManager : MonoBehaviour
         {
             currentSource.audioSource.volume = currentSource.volume;
             currentSource.audioSource.pitch = currentSource.pitch;
-        }
+            currentSource.audioSource.panStereo = currentSource.stereoPan;
+            currentSource.audioSource.spatialBlend = currentSource.spatialBlend;
+        }      
+
+        // Restore EQ state for this instrument
+        masterMixer.SetFloat("BassGain", currentSource.bassEnabled ? 2.0f : 1.0f);
+        masterMixer.SetFloat("MidGain", currentSource.midEnabled ? 2.0f : 1.0f);
+        masterMixer.SetFloat("TrebleGain", currentSource.trebleEnabled ? 2.0f : 1.0f);
+
+        // Update button appearance
+        UpdateEQButton(bassButton, currentSource.bassEnabled);
+        UpdateEQButton(midButton, currentSource.midEnabled);
+        UpdateEQButton(trebleButton, currentSource.trebleEnabled);
 
         Debug.Log("Selected: " + currentSource.deviceName);
     }
@@ -164,32 +176,32 @@ public class AudioManager : MonoBehaviour
 
     public void ToggleBass()
     {
-        bassEnabled = !bassEnabled;
-        masterMixer.SetFloat("BassGain", bassEnabled ? 2.0f : 1.0f);
+        currentSource.bassEnabled = !currentSource.bassEnabled;
+        masterMixer.SetFloat("BassGain", currentSource.bassEnabled ? 2.0f : 1.0f);
 
-        UpdateEQButton(bassButton, bassEnabled);
+        UpdateEQButton(bassButton, currentSource.bassEnabled);
 
-        Debug.Log($"Bass {(bassEnabled ? "ON" : "OFF")}");
+        Debug.Log($"Bass {(currentSource.bassEnabled ? "ON" : "OFF")}");
     }
 
     public void ToggleMid()
     {
-        midEnabled = !midEnabled;
-        masterMixer.SetFloat("MidGain", midEnabled ? 2.0f : 1.0f);
+        currentSource.midEnabled = !currentSource.midEnabled;
+        masterMixer.SetFloat("MidGain", currentSource.midEnabled ? 2.0f : 1.0f);
 
-        UpdateEQButton(midButton, midEnabled);
+        UpdateEQButton(midButton, currentSource.midEnabled);
 
-        Debug.Log($"Mid {(midEnabled ? "ON" : "OFF")}");
+        Debug.Log($"Mid {(currentSource.midEnabled ? "ON" : "OFF")}");
     }
 
     public void ToggleTreble()
     {
-        trebleEnabled = !trebleEnabled;
-        masterMixer.SetFloat("TrebleGain", trebleEnabled ? 2.0f : 1.0f);
+        currentSource.trebleEnabled = !currentSource.trebleEnabled;
+        masterMixer.SetFloat("TrebleGain", currentSource.trebleEnabled ? 2.0f : 1.0f);
 
-        UpdateEQButton(trebleButton, trebleEnabled);
+        UpdateEQButton(trebleButton, currentSource.trebleEnabled);
 
-        Debug.Log($"Treble {(trebleEnabled ? "ON" : "OFF")}");
+        Debug.Log($"Treble {(currentSource.trebleEnabled ? "ON" : "OFF")}");
     }
 
     private void UpdateEQButton(Button button, bool enabled)
