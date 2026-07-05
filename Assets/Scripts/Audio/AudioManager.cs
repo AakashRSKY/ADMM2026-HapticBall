@@ -21,6 +21,10 @@ public class AudioManager : MonoBehaviour
     private readonly Color eqOnTextColor = Color.white;
     private readonly Color eqOffTextColor = Color.black;
 
+    private AudioSourceData[] allSources;
+    [SerializeField] private Button muteButton;
+    [SerializeField] private Button soloButton;
+
     /*private bool bassEnabled = false;
     private bool midEnabled = false;
     private bool trebleEnabled = false;*/
@@ -48,6 +52,9 @@ public class AudioManager : MonoBehaviour
         UpdateEQButton(bassButton, false);
         UpdateEQButton(midButton, false);
         UpdateEQButton(trebleButton, false);
+
+        allSources = FindObjectsByType<AudioSourceData>(
+            FindObjectsSortMode.None);
     }
 
     public void SelectSource(AudioSourceData source)
@@ -214,5 +221,68 @@ public class AudioManager : MonoBehaviour
 
         if (text != null)
             text.color = enabled ? eqOnTextColor : eqOffTextColor;
+    }
+
+    public void ToggleMute()
+    {
+        if (currentSource == null)
+            return;
+
+        currentSource.isMuted = !currentSource.isMuted;
+
+        UpdateAudioStates();
+    }
+
+    public void ToggleSolo()
+    {
+        if (currentSource == null)
+            return;
+
+        currentSource.isSolo = !currentSource.isSolo;
+
+        UpdateAudioStates();
+    }
+
+    private void UpdateAudioStates()
+    {
+        bool anySolo = false;
+
+        // Check if any instrument is soloed
+        foreach (AudioSourceData source in allSources)
+        {
+            if (source.isSolo)
+            {
+                anySolo = true;
+                break;
+            }
+        }
+
+        // Apply mute/solo logic
+        foreach (AudioSourceData source in allSources)
+        {
+            if (source.audioSource == null)
+                continue;
+
+            bool shouldPlay = true;
+
+            if (anySolo)
+            {
+                shouldPlay = source.isSolo;
+            }
+
+            if (source.isMuted)
+            {
+                shouldPlay = false;
+            }
+
+            source.audioSource.mute = !shouldPlay;
+        }
+
+        // Update button appearance
+        if (currentSource != null)
+        {
+            UpdateEQButton(muteButton, currentSource.isMuted);
+            UpdateEQButton(soloButton, currentSource.isSolo);
+        }
     }
 }

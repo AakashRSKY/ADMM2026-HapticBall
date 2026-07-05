@@ -19,4 +19,8 @@ public class AudioSourceData : MonoBehaviour
     public bool bassEnabled;
     public bool midEnabled;
     public bool trebleEnabled;
+
+    [Header("Playback")]
+    public bool isMuted = false;
+    public bool isSolo = false;
 }
