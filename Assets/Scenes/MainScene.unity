@@ -405,10 +405,10 @@ MonoBehaviour:
   m_FillRect: {fileID: 407180830}
   m_HandleRect: {fileID: 594933467}
   m_Direction: 0
-  m_MinValue: 0
+  m_MinValue: -1
   m_MaxValue: 1
   m_WholeNumbers: 0
-  m_Value: 0.5
+  m_Value: 0
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -473,10 +473,10 @@ MonoBehaviour:
   m_FillRect: {fileID: 20566831}
   m_HandleRect: {fileID: 405929700}
   m_Direction: 0
-  m_MinValue: 0
-  m_MaxValue: 1
+  m_MinValue: 0.5
+  m_MaxValue: 1.5
   m_WholeNumbers: 0
-  m_Value: 0.7
+  m_Value: 1
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -1168,7 +1168,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelUIManager
   deviceTitle: {fileID: 222336409}
-  connectionStatus: {fileID: 1545176386}
   volumeSlider: {fileID: 193566193}
   pitchSlider: {fileID: 931849370}
   stereoPanSlider: {fileID: 0}
@@ -2418,7 +2417,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 554649220}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1845474807}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: ToggleTreble
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &554649220
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2539,7 +2550,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 565942390}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1845474807}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: ToggleMid
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &565942390
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4119,7 +4142,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelUIManager
   deviceTitle: {fileID: 444422169}
-  connectionStatus: {fileID: 0}
   volumeSlider: {fileID: 706343558}
   pitchSlider: {fileID: 124366467}
   stereoPanSlider: {fileID: 89006206}
@@ -6977,7 +6999,7 @@ AudioSource:
   m_GameObject: {fileID: 1630597375}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 24300002, guid: d9e6f3f8213e9b04ba1f5372a006cbb2, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 25d6fa707c77fd2468782431ad98d7e6, type: 3}
   m_PlayOnAwake: 1
@@ -6991,7 +7013,7 @@ AudioSource:
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 15
-  Pan2D: 0
+  Pan2D: -0.153
   rolloffMode: 0
   BypassEffects: 0
   BypassListenerEffects: 0
@@ -7025,7 +7047,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -7166,7 +7188,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1640429858}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1845474807}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: ToggleBass
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1640429858
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7905,7 +7939,7 @@ MonoBehaviour:
   m_MinValue: 0
   m_MaxValue: 1
   m_WholeNumbers: 0
-  m_Value: 0.6
+  m_Value: 0
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -8098,6 +8132,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   audioSource: {fileID: 1630597377}
   panelUI: {fileID: 952654265}
+  masterMixer: {fileID: 24100000, guid: d9e6f3f8213e9b04ba1f5372a006cbb2, type: 2}
   volume: 0.8
   pitch: 0.7
   stereoPan: 0.6

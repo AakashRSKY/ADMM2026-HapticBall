@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Audio;
 
 public class AudioManager : MonoBehaviour
 {
@@ -7,19 +8,26 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private PanelUIManager panelUI;
     private AudioSourceData currentSource;
     private AudioSphereVisuals currentVisuals;
+
+    [Header("Equalizer")]
+    [SerializeField] private AudioMixer masterMixer;
+
+    private bool bassEnabled = false;
+    private bool midEnabled = false;
+    private bool trebleEnabled = false;
     
     [Header("Current Audio Settings")]
     [Range(0f, 1f)]
-    public float volume = 0.8f;
+    public float volume = 1f;
+
+    [Range(0.5f, 1.5f)]
+    public float pitch = 1f;
+
+    [Range(-1f, 1f)]
+    public float stereoPan = 0f;
 
     [Range(0f, 1f)]
-    public float pitch = 0.5f;
-
-    [Range(0f, 1f)]
-    public float stereoPan = 0.6f;
-
-    [Range(0f, 1f)]
-    public float spatialBlend = 0.7f;
+    public float spatialBlend = 0.5f;
 
     private void Start()
     {
@@ -88,6 +96,11 @@ public class AudioManager : MonoBehaviour
 
         currentSource.pitch = value;
 
+        if (currentSource.audioSource != null)
+        {
+            currentSource.audioSource.pitch = value;
+        }
+
         if (currentVisuals != null)
         {
             currentVisuals.SetPitch(value);
@@ -102,6 +115,11 @@ public class AudioManager : MonoBehaviour
             return;
 
         currentSource.stereoPan = value;
+
+        if (currentSource.audioSource != null)
+        {
+            currentSource.audioSource.panStereo = value;
+        }
 
         if (currentVisuals != null)
         {
@@ -129,5 +147,29 @@ public class AudioManager : MonoBehaviour
         }
 
         Debug.Log($"Spatial Blend = {value:F2}");
+    }
+
+    public void ToggleBass()
+    {
+        bassEnabled = !bassEnabled;
+        masterMixer.SetFloat("BassGain", bassEnabled ? 2.0f : 1.0f);
+
+        Debug.Log($"Bass {(bassEnabled ? "ON" : "OFF")}");
+    }
+
+    public void ToggleMid()
+    {
+        midEnabled = !midEnabled;
+        masterMixer.SetFloat("MidGain", midEnabled ? 2.0f : 1.0f);
+
+        Debug.Log($"Mid {(midEnabled ? "ON" : "OFF")}");
+    }
+
+    public void ToggleTreble()
+    {
+        trebleEnabled = !trebleEnabled;
+        masterMixer.SetFloat("TrebleGain", trebleEnabled ? 2.0f : 1.0f);
+
+        Debug.Log($"Treble {(trebleEnabled ? "ON" : "OFF")}");
     }
 }

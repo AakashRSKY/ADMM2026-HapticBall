@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!244 &-5945443168980783876
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 9400c86c6e41b744cbf14d1d62e46a14
+  m_EffectName: ParamEQ
+  m_MixLevel: fce8a1466f05ccb46954b77754bb97d9
+  m_Parameters:
+  - m_ParameterName: Center freq
+    m_GUID: 303eeaf09f6b42549a8ff2076e62af38
+  - m_ParameterName: Octave range
+    m_GUID: 8a59c853927e40f46992aae7eab34495
+  - m_ParameterName: Frequency gain
+    m_GUID: 003eff6dc482e164cae2f35e937014f6
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!241 &24100000
+AudioMixerController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MasterMixer
+  m_OutputGroup: {fileID: 0}
+  m_MasterGroup: {fileID: 24300002}
+  m_Snapshots:
+  - {fileID: 24500006}
+  m_StartSnapshot: {fileID: 24500006}
+  m_SuspendThreshold: -80
+  m_EnableSuspend: 1
+  m_UpdateMode: 0
+  m_ExposedParameters:
+  - guid: 20beafd090e47f9439f2c6ab288661a3
+    name: BassGain
+  - guid: 003eff6dc482e164cae2f35e937014f6
+    name: MidGain
+  - guid: efe13ab1a36f1444ca5e822b62169df3
+    name: TrebleGain
+  m_AudioMixerGroupViews:
+  - guids:
+    - 1173b7939831d134aab49625a1ff1b16
+    name: View
+  m_CurrentViewIndex: 0
+  m_TargetSnapshot: {fileID: 24500006}
+--- !u!243 &24300002
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Master
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 1173b7939831d134aab49625a1ff1b16
+  m_Children: []
+  m_Volume: 023b6a3e851f79f40bfcf14675e4f261
+  m_Pitch: 2247ae04d4e6728438a35e15d550803f
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 24400004}
+  - {fileID: 4788794080164054534}
+  - {fileID: -5945443168980783876}
+  - {fileID: 6262044261213791348}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!244 &24400004
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: ee692955b1237054ab4e5eb9bdce2dda
+  m_EffectName: Attenuation
+  m_MixLevel: 5ad31dcab1be9184e96ddfb38082e49b
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!245 &24500006
+AudioMixerSnapshotController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Snapshot
+  m_AudioMixer: {fileID: 24100000}
+  m_SnapshotID: 85291335d35a0d94a93913d9b8fdc3ce
+  m_FloatValues:
+    20beafd090e47f9439f2c6ab288661a3: 1
+    303eeaf09f6b42549a8ff2076e62af38: 1000
+    bb16b501f063d234eb386516bc385e44: 100
+    efe13ab1a36f1444ca5e822b62169df3: 1
+    8a59c853927e40f46992aae7eab34495: 2
+    4854ec5861e177947bac093f394bdf6c: 2
+    c80d2ee8ca2d90843b6cf195dfd7348a: 2
+    009af32ab00dbb344bd9ae5a3e45b379: 6000
+    003eff6dc482e164cae2f35e937014f6: 1
+    023b6a3e851f79f40bfcf14675e4f261: 20
+  m_TransitionOverrides: {}
+--- !u!244 &4788794080164054534
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: a59d90ccc59d6704a9f94e0a59e643d7
+  m_EffectName: ParamEQ
+  m_MixLevel: 10e72a14a6b760640a2cfbaf0be0a16d
+  m_Parameters:
+  - m_ParameterName: Center freq
+    m_GUID: bb16b501f063d234eb386516bc385e44
+  - m_ParameterName: Octave range
+    m_GUID: c80d2ee8ca2d90843b6cf195dfd7348a
+  - m_ParameterName: Frequency gain
+    m_GUID: 20beafd090e47f9439f2c6ab288661a3
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!244 &6262044261213791348
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 95861ce9e9df97a4d9849823ec74c7a3
+  m_EffectName: ParamEQ
+  m_MixLevel: 3c2c7fc88fff29a4a88ade2eef4225fa
+  m_Parameters:
+  - m_ParameterName: Center freq
+    m_GUID: 009af32ab00dbb344bd9ae5a3e45b379
+  - m_ParameterName: Octave range
+    m_GUID: 4854ec5861e177947bac093f394bdf6c
+  - m_ParameterName: Frequency gain
+    m_GUID: efe13ab1a36f1444ca5e822b62169df3
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
