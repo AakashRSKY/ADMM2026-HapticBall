@@ -137,7 +137,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 33182442e66731b489bae746e23d820b, type: 2}
     - target: {fileID: 919132149155446097, guid: ff38bdc5289e93845b5f5d32ad79ea70, type: 3}
       propertyPath: m_Name
-      value: AudioOrb_New
+      value: AudioOrb
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: ff38bdc5289e93845b5f5d32ad79ea70, type: 3}
       propertyPath: m_IsActive
@@ -329,7 +329,7 @@ MonoBehaviour:
   sourceData: {fileID: 0}
   panelAnchor: {fileID: 4765762397013499676}
   audioManager: {fileID: 0}
-  idleScaleMultiplier: 10
+  idleScaleMultiplier: 1
   scaleSmoothSpeed: 8
   panelAnimator: {fileID: 0}
   smoothTime: 0.15
