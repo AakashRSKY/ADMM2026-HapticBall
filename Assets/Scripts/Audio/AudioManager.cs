@@ -36,7 +36,7 @@ public class AudioManager : MonoBehaviour
     public float stereoPan = 0f;
 
     [Range(0f, 1f)]
-    public float spatialBlend = 0.5f;
+    public float spatialBlend = 0f;
 
     private void Start()
     {
@@ -50,10 +50,10 @@ public class AudioManager : MonoBehaviour
         UpdateEQButton(trebleButton, false);
     }
 
-    /*public void SelectSource(AudioSourceData source)
+    public void SelectSource(AudioSourceData source)
     {
         currentSource = source;
-        currentVisuals = source.visuals;
+        /*currentVisuals = source.visuals;*/
 
         if (panelUI != null)
             panelUI.UpdatePanel(source);
@@ -65,16 +65,16 @@ public class AudioManager : MonoBehaviour
         }
 
         Debug.Log("Selected: " + currentSource.deviceName);
-    }*/
+    }
 
-    public void SelectSource(AudioSourceData source)
+    /*public void SelectSource(AudioSourceData source)
     {
         Debug.Log("ENTERED SelectSource");
 
         currentSource = source;
 
         Debug.Log(currentSource.deviceName);
-    }
+    }*/
 
     public void SetVolume(float value)
     {

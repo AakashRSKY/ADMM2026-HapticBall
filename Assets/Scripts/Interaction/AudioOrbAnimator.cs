@@ -60,7 +60,7 @@ public class AudioOrbAnimator : MonoBehaviour
     {
         RotatePart(ring1, Vector3.up, ring1Speed * speedMultiplier);
         RotatePart(ring2, Vector3.right, ring2Speed * speedMultiplier);
-        RotatePart(ring3, Vector3.forward, ring3Speed * speedMultiplier);
+        RotatePart(ring3, Vector3.up, ring3Speed * speedMultiplier);
 
         RotatePart(swirl1, Vector3.up, swirl1Speed * speedMultiplier);
         RotatePart(swirl2, Vector3.up, swirl2Speed * speedMultiplier);

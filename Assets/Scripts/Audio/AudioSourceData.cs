@@ -9,7 +9,7 @@ public class AudioSourceData : MonoBehaviour
     [Range(0f,1f)] public float volume = 1f;
     [Range(0.5f, 1.5f)] public float pitch = 1f;
     [Range(-1f, 1f)] public float stereoPan = 0f;
-    [Range(0f, 1f)] public float spatialBlend = 0.5f;
+    [Range(0f, 1f)] public float spatialBlend = 0f;
 
     [Header("Audio")]
     public AudioSource audioSource;
