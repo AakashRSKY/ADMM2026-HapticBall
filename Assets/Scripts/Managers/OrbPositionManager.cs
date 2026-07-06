@@ -18,15 +18,7 @@ public class OrbPositionManager : MonoBehaviour
     [SerializeField] private float minHeight = 1.2f;
     [SerializeField] private float maxHeight = 1.8f;
 
-    private void Start()
-    {
-        if (!randomizePositions)
-            return;
-
-        RandomizeOrbPositions();
-    }
-
-    private void RandomizeOrbPositions()
+    public void RandomizeOrbPositions()
     {
         AudioSphereManager[] orbs = FindObjectsByType<AudioSphereManager>();
 
@@ -82,6 +74,8 @@ public class OrbPositionManager : MonoBehaviour
             position.y = height;
 
             orbs[i].transform.position = position;
+            Debug.Log($"{orbs[i].name} | ID={orbs[i].GetInstanceID()} | Pos={orbs[i].transform.position}");
+            orbs[i].SetHomePosition(position);
         }
     }
 }

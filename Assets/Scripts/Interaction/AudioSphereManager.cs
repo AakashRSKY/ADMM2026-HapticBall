@@ -9,6 +9,7 @@ public class AudioSphereManager : MonoBehaviour
     [SerializeField] private MeshRenderer glowRenderer;
 
     [SerializeField] private AudioSourceData sourceData;
+    public AudioSourceData SourceData => sourceData;
     [SerializeField] private Transform panelAnchor;
 
     [SerializeField] private GameObject nameCanvas;
@@ -190,5 +191,10 @@ public class AudioSphereManager : MonoBehaviour
             ReturnHome();
 
         ChangeState(InteractionState.Idle);
+    }
+
+    public void SetHomePosition(Vector3 position)
+    {
+        originalPosition = position;
     }
 }
