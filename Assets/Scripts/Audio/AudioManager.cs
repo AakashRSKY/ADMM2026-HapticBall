@@ -77,6 +77,9 @@ public class AudioManager : MonoBehaviour
         UpdateEQButton(midButton, currentSource.midEnabled);
         UpdateEQButton(trebleButton, currentSource.trebleEnabled);
 
+        UpdateEQButton(muteButton, currentSource.isMuted);
+        UpdateEQButton(soloButton, currentSource.isSolo);
+
         Debug.Log("Selected: " + currentSource.deviceName);
     }
 
