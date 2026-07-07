@@ -4994,6 +4994,7 @@ GameObject:
   - component: {fileID: 735694685}
   - component: {fileID: 735694684}
   - component: {fileID: 735694683}
+  - component: {fileID: 735694690}
   m_Layer: 0
   m_Name: Managers
   m_TagString: Untagged
@@ -5036,7 +5037,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 735694681}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 13b3952b89a5db34689baf384d8c4e95, type: 3}
   m_Name: 
@@ -5090,6 +5091,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4fd2766a64c6b794990c43534902cdbe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
+--- !u!114 &735694690
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 735694681}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: feab7ea11f5a311479767f101bc6e1d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::XRInputManager
+  xrCamera: {fileID: 936276324}
 --- !u!1 &748995012
 GameObject:
   m_ObjectHideFlags: 0
