@@ -4,6 +4,7 @@ public class GameManager : MonoBehaviour
 {
     [Header("UI")]
     [SerializeField] private GameObject mainMenu;
+    [SerializeField] private GameObject mainMenuCanvas;
     [SerializeField] private GameObject gestureGuide;
 
     [Header("Scene")]
@@ -24,7 +25,8 @@ public class GameManager : MonoBehaviour
 
     public void StartExperience()
     {
-        mainMenu.SetActive(false);
+        // mainMenu.SetActive(false);
+        mainMenuCanvas.SetActive(false);
         gestureGuide.SetActive(false);
         systemMenu.SetActive(false);
 
