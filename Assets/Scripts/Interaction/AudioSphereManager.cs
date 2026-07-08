@@ -41,11 +41,16 @@ public class AudioSphereManager : MonoBehaviour
 
     private InteractionState currentState = InteractionState.Idle;
 
+    private Rigidbody rb;
+
     private void Awake()
     {
         interactionManager = FindAnyObjectByType<InteractionManager>();
         visuals = GetComponent<AudioSphereVisuals>();
         ChangeState(InteractionState.Idle);
+
+        if (rb != null)
+            rb.useGravity = false; // orbs shouldn't fall under gravity
     }
 
     private void Start()
@@ -66,14 +71,14 @@ public class AudioSphereManager : MonoBehaviour
     private void Update()
     {
         // Move while grabbed
-        if (currentState == InteractionState.Grabbed && grabPoint != null)
+        /* if (currentState == InteractionState.Grabbed && grabPoint != null)
         {
             transform.position = Vector3.SmoothDamp(
                 transform.position,
                 grabPoint.position,
                 ref grabVelocity,
                 smoothTime);
-        }
+        }*/
 
         // Return home
         if (returningHome)
@@ -110,8 +115,10 @@ public class AudioSphereManager : MonoBehaviour
     public void ReturnHome()
     {
         grabPoint = null;
-
         returningHome = true;
+
+        if (rb != null)
+            rb.isKinematic = true;
 
         ChangeState(InteractionState.Idle);
 
@@ -120,6 +127,18 @@ public class AudioSphereManager : MonoBehaviour
             panelAnimator.Hide();
 
         }
+    }
+
+    // Wire this to "When Select" on the Interactable Unity Event Wrapper
+    public void OnGrabbedISDK()
+    {
+        Grab(null); // grabPoint no longer needed for position; ISDK handles that now
+    }
+
+    // Wire this to "When Unselect" on the Interactable Unity Event Wrapper
+    public void OnReleasedISDK()
+    {
+        Release();
     }
 
     private void ChangeState(InteractionState newState)
