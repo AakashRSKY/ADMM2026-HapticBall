@@ -26,7 +26,7 @@ public class AudioSphereManager : MonoBehaviour
     private Vector3 originalScale;
 
     [Header("Scale")]
-    [SerializeField] private float idleScaleMultiplier = 3.5f;
+    [SerializeField] private float idleScaleMultiplier = 1f;
     [SerializeField] private float scaleSmoothSpeed = 8f;
 
     private bool returningHome;
@@ -101,10 +101,10 @@ public class AudioSphereManager : MonoBehaviour
         }
 
         // Scale behaviour
-        Vector3 targetScale =
-            currentState == InteractionState.Grabbed
+        Vector3 targetScale = originalScale;
+            /*currentState == InteractionState.Grabbed
             ? originalScale
-            : originalScale * idleScaleMultiplier;
+            : originalScale * idleScaleMultiplier;*/
 
         transform.localScale = Vector3.Lerp(
             transform.localScale,
