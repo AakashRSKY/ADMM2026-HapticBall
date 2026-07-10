@@ -230,7 +230,7 @@ GameObject:
   - component: {fileID: 20566831}
   - component: {fileID: 20566833}
   - component: {fileID: 20566832}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Fill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -269,7 +269,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+  m_Color: {r: 1, g: 0.9803922, b: 0.9803922, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -306,7 +306,7 @@ GameObject:
   - component: {fileID: 35897391}
   - component: {fileID: 35897390}
   - component: {fileID: 35897389}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Save
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -534,7 +534,7 @@ GameObject:
   - component: {fileID: 40605821}
   - component: {fileID: 40605820}
   - component: {fileID: 40605819}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Load
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -582,10 +582,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9450981, g: 0.9450981, b: 0.9450981, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_NormalColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    m_HighlightedColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    m_PressedColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    m_SelectedColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -618,7 +618,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.2, g: 0.2, b: 0.2, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -655,7 +655,7 @@ GameObject:
   - component: {fileID: 45515522}
   - component: {fileID: 45515521}
   - component: {fileID: 45515520}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Reset
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -822,7 +822,7 @@ GameObject:
   m_Component:
   - component: {fileID: 89006205}
   - component: {fileID: 89006206}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: StereoPanSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -873,7 +873,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_HighlightedColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
@@ -1081,7 +1081,7 @@ GameObject:
   m_Component:
   - component: {fileID: 124366468}
   - component: {fileID: 124366467}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: RoomPitchSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1110,7 +1110,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_HighlightedColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
@@ -1232,7 +1232,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ffe41fe81087fa41a2062cc69b99615, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _transferOnSecondSelection: 0
+  _transferOnSecondSelection: 1
   _addNewPointsToFront: 0
   _forwardElement: {fileID: 0}
   _canvas: {fileID: 952654268}
@@ -1394,7 +1394,7 @@ GameObject:
   - component: {fileID: 166683292}
   - component: {fileID: 166683291}
   - component: {fileID: 166683290}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: SettingRow_SpatialBlend
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1608,7 +1608,6 @@ Transform:
   - {fileID: 87126658}
   - {fileID: 1714043954}
   - {fileID: 712891391}
-  - {fileID: 952654269}
   - {fileID: 1845474808}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1796,7 +1795,7 @@ GameObject:
   - component: {fileID: 295731430}
   - component: {fileID: 295731432}
   - component: {fileID: 295731431}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: EqualizerLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1933,7 +1932,7 @@ GameObject:
   - component: {fileID: 298983053}
   - component: {fileID: 298983055}
   - component: {fileID: 298983054}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Fill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1972,7 +1971,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+  m_Color: {r: 1, g: 0.9803922, b: 0.9803922, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2006,7 +2005,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 312354305}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Handle Slide Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2042,7 +2041,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 313782104}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Fill Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2249,7 +2248,7 @@ GameObject:
   - component: {fileID: 349514437}
   - component: {fileID: 349514439}
   - component: {fileID: 349514438}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Handle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2288,7 +2287,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+  m_Color: {r: 1, g: 0.8941177, b: 0.882353, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2324,7 +2323,7 @@ GameObject:
   - component: {fileID: 349866887}
   - component: {fileID: 349866889}
   - component: {fileID: 349866888}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: GestureGuidePanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2402,7 +2401,7 @@ GameObject:
   - component: {fileID: 362317802}
   - component: {fileID: 362317804}
   - component: {fileID: 362317803}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2445,7 +2444,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.15686275, g: 0.21568628, b: 0.29411766, a: 0.972549}
+  m_Color: {r: 0.1, g: 0.1, b: 0.1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2470,6 +2469,37 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 362317801}
   m_CullTransparentMesh: 1
+--- !u!1 &371162466
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 371162467}
+  m_Layer: 0
+  m_Name: UIAnchor
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &371162467
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 371162466}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0.2}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 936276323}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &397509214
 GameObject:
   m_ObjectHideFlags: 0
@@ -2482,7 +2512,7 @@ GameObject:
   - component: {fileID: 397509218}
   - component: {fileID: 397509217}
   - component: {fileID: 397509216}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: BackButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2614,7 +2644,7 @@ GameObject:
   - component: {fileID: 405929700}
   - component: {fileID: 405929701}
   - component: {fileID: 405929702}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Handle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2661,7 +2691,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+  m_Color: {r: 1, g: 0.8941177, b: 0.882353, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2689,7 +2719,7 @@ GameObject:
   - component: {fileID: 407180830}
   - component: {fileID: 407180832}
   - component: {fileID: 407180831}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Fill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2728,7 +2758,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+  m_Color: {r: 1, g: 0.9803922, b: 0.9803922, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2764,13 +2794,13 @@ GameObject:
   - component: {fileID: 420682734}
   - component: {fileID: 420682736}
   - component: {fileID: 420682735}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Divider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &420682734
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2839,7 +2869,7 @@ GameObject:
   - component: {fileID: 444422167}
   - component: {fileID: 444422168}
   - component: {fileID: 444422169}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Title
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2902,8 +2932,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294638335
+  m_fontColor: {r: 1, g: 0.9803922, b: 0.9803922, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -3551,7 +3581,7 @@ GameObject:
   - component: {fileID: 530080078}
   - component: {fileID: 530080077}
   - component: {fileID: 530080076}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Continue
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3599,10 +3629,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 0.32210526, b: 0, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_NormalColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    m_HighlightedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+    m_PressedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+    m_SelectedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -3647,7 +3677,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.2, g: 0.2, b: 0.2, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -3683,7 +3713,7 @@ GameObject:
   - component: {fileID: 534008703}
   - component: {fileID: 534008706}
   - component: {fileID: 534008705}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: SettingRow_Equalizer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3760,7 +3790,7 @@ GameObject:
   - component: {fileID: 554649221}
   - component: {fileID: 554649220}
   - component: {fileID: 554649219}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Treble
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3808,10 +3838,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 0.39215687}
-    m_PressedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
-    m_SelectedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+    m_NormalColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    m_HighlightedColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
+    m_PressedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+    m_SelectedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
     m_DisabledColor: {r: 0.49056602, g: 0.46511212, b: 0.46511212, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -3893,7 +3923,7 @@ GameObject:
   - component: {fileID: 560391724}
   - component: {fileID: 560391723}
   - component: {fileID: 560391722}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Solo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3921,10 +3951,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 0.39215687}
-    m_PressedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
-    m_SelectedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+    m_NormalColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    m_HighlightedColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
+    m_PressedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+    m_SelectedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
     m_DisabledColor: {r: 0.46257564, g: 0.5112051, b: 0.5188679, a: 0.9019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -4179,7 +4209,7 @@ GameObject:
   - component: {fileID: 565942391}
   - component: {fileID: 565942390}
   - component: {fileID: 565942389}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Mid
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4227,10 +4257,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 0.39215687}
-    m_PressedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
-    m_SelectedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+    m_NormalColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    m_HighlightedColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
+    m_PressedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+    m_SelectedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
     m_DisabledColor: {r: 0.4919455, g: 0.51520306, b: 0.5188679, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -4311,7 +4341,7 @@ GameObject:
   - component: {fileID: 594933467}
   - component: {fileID: 594933469}
   - component: {fileID: 594933468}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Handle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4350,7 +4380,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+  m_Color: {r: 1, g: 0.8941177, b: 0.882353, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -4391,10 +4421,18 @@ PrefabInstance:
       propertyPath: _centerEyeCamera
       value: 
       objectReference: {fileID: 936276324}
+    - target: {fileID: 993019234162732016, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: _supportedGrabTypes
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2336446269904782542, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: _centerEyeCamera
       value: 
       objectReference: {fileID: 936276324}
+    - target: {fileID: 3774012668400742812, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: _supportedGrabTypes
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 4094531393576734761, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: _maxLength
       value: 10
@@ -4517,7 +4555,7 @@ GameObject:
   m_Component:
   - component: {fileID: 625374776}
   - component: {fileID: 625374777}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Content
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4608,7 +4646,7 @@ GameObject:
   - component: {fileID: 643030624}
   - component: {fileID: 643030626}
   - component: {fileID: 643030625}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: ExitText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4663,8 +4701,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294638335
+  m_fontColor: {r: 1, g: 0.9803922, b: 0.9803922, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -4794,7 +4832,7 @@ MonoBehaviour:
   _monoscopic: 0
   _sharpenType: 0
   _disableRecording: 0
-  _enableDynamicResolution: 0
+  _enableDynamicResolution: 1
   minDynamicResolutionScale: 1
   maxDynamicResolutionScale: 1
   quest2MinDynamicResolutionScale: 0.7
@@ -4849,7 +4887,7 @@ MonoBehaviour:
   requestBodyTrackingPermissionOnStartup: 0
   requestFaceTrackingPermissionOnStartup: 0
   requestEyeTrackingPermissionOnStartup: 0
-  requestScenePermissionOnStartup: 0
+  requestScenePermissionOnStartup: 1
   requestRecordAudioPermissionOnStartup: 0
   requestPassthroughCameraAccessPermissionOnStartup: 0
   _localDimming: 1
@@ -5081,7 +5119,7 @@ GameObject:
   m_Component:
   - component: {fileID: 706343557}
   - component: {fileID: 706343558}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: RoomVolumeSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5132,7 +5170,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_HighlightedColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
@@ -5291,7 +5329,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 13b3952b89a5db34689baf384d8c4e95, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HandTrackingManager
-  grabPoint: {fileID: 708641910}
 --- !u!114 &735694685
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5367,7 +5404,7 @@ GameObject:
   - component: {fileID: 748995013}
   - component: {fileID: 748995015}
   - component: {fileID: 748995014}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Image
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5406,7 +5443,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.5294118, g: 0.8078432, b: 0.9215687, a: 1}
+  m_Color: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -5611,7 +5648,7 @@ GameObject:
   - component: {fileID: 756274092}
   - component: {fileID: 756274094}
   - component: {fileID: 756274093}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: StartText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5666,8 +5703,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294638335
+  m_fontColor: {r: 1, g: 0.9803922, b: 0.9803922, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -5748,7 +5785,7 @@ GameObject:
   - component: {fileID: 759568910}
   - component: {fileID: 759568912}
   - component: {fileID: 759568911}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5916,7 +5953,7 @@ GameObject:
   - component: {fileID: 815972718}
   - component: {fileID: 815972720}
   - component: {fileID: 815972719}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: LoadText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6051,7 +6088,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 843834662}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Handle Slide Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6125,7 +6162,7 @@ GameObject:
   - component: {fileID: 889924407}
   - component: {fileID: 889924409}
   - component: {fileID: 889924408}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: StereoPanLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6313,7 +6350,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 371162467}
   m_Father: {fileID: 1981189061}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!20 &936276324
@@ -6529,7 +6567,8 @@ GameObject:
   - component: {fileID: 952654263}
   - component: {fileID: 952654265}
   - component: {fileID: 952654264}
-  m_Layer: 5
+  - component: {fileID: 952654270}
+  m_Layer: 3
   m_Name: AudioControlPanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6549,6 +6588,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioControlPanelAnimator
   smoothTime: 0.12
+  panelOffset: {x: -0.01, y: 0.2, z: 0}
+  panelRotationOffset: {x: 15, y: -20, z: 0}
+  xrCamera: {fileID: 936276323}
 --- !u!114 &952654264
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6556,7 +6598,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 952654262}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 46228c91c08dee74d8529d7fde7388e7, type: 3}
   m_Name: 
@@ -6651,19 +6693,47 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 952654262}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.3}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.001, y: 0.001, z: 0.001}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 362317802}
   - {fileID: 146035029}
-  m_Father: {fileID: 208358416}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 1.47862, y: -0.01067996}
+  m_AnchoredPosition: {x: -477.7924, y: 1010.66925}
   m_SizeDelta: {x: 115.7, y: 61.1}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &952654270
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 952654262}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee10491ef6d5d1d49a270cf6b09bdc19, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.VR::OVROverlayCanvas
+  _mipmapMode: 0
+  _dynamicResolution: 1
+  _redrawResolutionThreshold: 2147483647
+  rectTransform: {fileID: 952654269}
+  maxTextureSize: 2048
+  manualRedraw: 0
+  renderInterval: 1
+  renderIntervalFrameOffset: 0
+  superSample: 0
+  layer: 5
+  opacity: 2
+  shape: 0
+  curveRadius: 1
+  overlapMask: 0
+  compositionMode: 1
+  _overlayEnabled: 1
 --- !u!1 &968386209
 GameObject:
   m_ObjectHideFlags: 0
@@ -6676,7 +6746,8 @@ GameObject:
   - component: {fileID: 968386213}
   - component: {fileID: 968386212}
   - component: {fileID: 968386211}
-  m_Layer: 5
+  - component: {fileID: 968386214}
+  m_Layer: 3
   m_Name: SystemMenuCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6767,6 +6838,34 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!114 &968386214
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 968386209}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee10491ef6d5d1d49a270cf6b09bdc19, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.VR::OVROverlayCanvas
+  _mipmapMode: 0
+  _dynamicResolution: 1
+  _redrawResolutionThreshold: 2147483647
+  rectTransform: {fileID: 968386210}
+  maxTextureSize: 2048
+  manualRedraw: 0
+  renderInterval: 1
+  renderIntervalFrameOffset: 0
+  superSample: 0
+  layer: 5
+  opacity: 2
+  shape: 0
+  curveRadius: 1
+  overlapMask: 0
+  compositionMode: 1
+  _overlayEnabled: 1
 --- !u!1 &975608724
 GameObject:
   m_ObjectHideFlags: 0
@@ -6778,7 +6877,7 @@ GameObject:
   - component: {fileID: 975608725}
   - component: {fileID: 975608727}
   - component: {fileID: 975608726}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6833,8 +6932,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -6916,7 +7015,7 @@ GameObject:
   - component: {fileID: 1034826912}
   - component: {fileID: 1034826911}
   - component: {fileID: 1034826910}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: SettingRow_StereoPan
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7013,7 +7112,7 @@ GameObject:
   - component: {fileID: 1057662622}
   - component: {fileID: 1057662624}
   - component: {fileID: 1057662623}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: HAPTIC_ORCHESTRA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7151,7 +7250,7 @@ GameObject:
   - component: {fileID: 1074240097}
   - component: {fileID: 1074240096}
   - component: {fileID: 1074240095}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Start
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7199,10 +7298,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 0.32210526, b: 0, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_NormalColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    m_HighlightedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+    m_PressedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+    m_SelectedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -7247,7 +7346,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.2, g: 0.2, b: 0.2, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -7281,7 +7380,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1076130961}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Fill Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7319,7 +7418,7 @@ GameObject:
   - component: {fileID: 1076772298}
   - component: {fileID: 1076772300}
   - component: {fileID: 1076772299}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: RoomPitchLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7456,7 +7555,7 @@ GameObject:
   - component: {fileID: 1088125776}
   - component: {fileID: 1088125778}
   - component: {fileID: 1088125777}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: ResumeText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7593,7 +7692,7 @@ GameObject:
   - component: {fileID: 1181900888}
   - component: {fileID: 1181900890}
   - component: {fileID: 1181900889}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Handle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7632,7 +7731,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+  m_Color: {r: 1, g: 0.8941177, b: 0.882353, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -7673,7 +7772,7 @@ GameObject:
   - component: {fileID: 1192646031}
   - component: {fileID: 1192646033}
   - component: {fileID: 1192646032}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7712,7 +7811,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.1, g: 0.1, b: 0.1, a: 1}
+  m_Color: {r: 0.3, g: 0.3, b: 0.3, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -7748,7 +7847,7 @@ GameObject:
   - component: {fileID: 1280849628}
   - component: {fileID: 1280849630}
   - component: {fileID: 1280849629}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7803,8 +7902,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -7886,7 +7985,7 @@ GameObject:
   - component: {fileID: 1292044138}
   - component: {fileID: 1292044137}
   - component: {fileID: 1292044136}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Save
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8051,7 +8150,7 @@ GameObject:
   - component: {fileID: 1301275937}
   - component: {fileID: 1301275939}
   - component: {fileID: 1301275938}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: MainMenuText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8186,7 +8285,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1325306222}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Handle Slide Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8256,7 +8355,7 @@ GameObject:
   - component: {fileID: 1342825377}
   - component: {fileID: 1342825375}
   - component: {fileID: 1342825378}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: SettingRow_Volume
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8518,7 +8617,7 @@ GameObject:
   - component: {fileID: 1359460426}
   - component: {fileID: 1359460425}
   - component: {fileID: 1359460424}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Resume
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8650,7 +8749,7 @@ GameObject:
   - component: {fileID: 1380085450}
   - component: {fileID: 1380085452}
   - component: {fileID: 1380085451}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: LoadText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8936,7 +9035,7 @@ GameObject:
   - component: {fileID: 1455743366}
   - component: {fileID: 1455743365}
   - component: {fileID: 1455743364}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Mute
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8984,10 +9083,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 0.39215687}
-    m_PressedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
-    m_SelectedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+    m_NormalColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    m_HighlightedColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
+    m_PressedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+    m_SelectedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
     m_DisabledColor: {r: 0.46257564, g: 0.5112051, b: 0.5188679, a: 0.9019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -9068,7 +9167,7 @@ GameObject:
   - component: {fileID: 1458655827}
   - component: {fileID: 1458655829}
   - component: {fileID: 1458655828}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: GestureGuideText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9123,8 +9222,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4286611584
+  m_fontColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -9236,7 +9335,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1513722833}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Handle Slide Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9383,7 +9482,7 @@ GameObject:
   - component: {fileID: 1573746213}
   - component: {fileID: 1573746215}
   - component: {fileID: 1573746214}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: RoomVolumeLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9647,7 +9746,7 @@ GameObject:
   - component: {fileID: 1593125570}
   - component: {fileID: 1593125572}
   - component: {fileID: 1593125571}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Fill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9686,7 +9785,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+  m_Color: {r: 1, g: 0.9803922, b: 0.9803922, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -9722,7 +9821,7 @@ GameObject:
   - component: {fileID: 1598589394}
   - component: {fileID: 1598589396}
   - component: {fileID: 1598589395}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9777,8 +9876,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -10013,7 +10112,7 @@ GameObject:
   - component: {fileID: 1640429859}
   - component: {fileID: 1640429858}
   - component: {fileID: 1640429857}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Bass
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10061,10 +10160,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 0.39215687}
-    m_PressedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
-    m_SelectedColor: {r: 0, g: 0.64705884, b: 0.7490196, a: 1}
+    m_NormalColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    m_HighlightedColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
+    m_PressedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+    m_SelectedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
     m_DisabledColor: {r: 0.46257564, g: 0.5112051, b: 0.5188679, a: 0.9019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -10298,7 +10397,7 @@ GameObject:
   - component: {fileID: 1647508657}
   - component: {fileID: 1647508659}
   - component: {fileID: 1647508658}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Gesture Instructions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10436,7 +10535,7 @@ GameObject:
   - component: {fileID: 1662418417}
   - component: {fileID: 1662418416}
   - component: {fileID: 1662418415}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10484,10 +10583,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 0.3254902, b: 0, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_NormalColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    m_HighlightedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+    m_PressedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+    m_SelectedColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -10520,7 +10619,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.2, g: 0.2, b: 0.2, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -10556,7 +10655,7 @@ GameObject:
   - component: {fileID: 1689069864}
   - component: {fileID: 1689069866}
   - component: {fileID: 1689069865}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: SystemMenuPanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10636,7 +10735,7 @@ GameObject:
   - component: {fileID: 1708514990}
   - component: {fileID: 1708514992}
   - component: {fileID: 1708514991}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Header
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10747,7 +10846,7 @@ GameObject:
   - component: {fileID: 1719903371}
   - component: {fileID: 1719903373}
   - component: {fileID: 1719903372}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10786,7 +10885,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.1, g: 0.1, b: 0.1, a: 1}
+  m_Color: {r: 0.3, g: 0.3, b: 0.3, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -10822,7 +10921,7 @@ GameObject:
   - component: {fileID: 1747425513}
   - component: {fileID: 1747425515}
   - component: {fileID: 1747425514}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: MainMenuPanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10868,7 +10967,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.15686275, g: 0.21568628, b: 0.29411766, a: 0.972549}
+  m_Color: {r: 0.1, g: 0.1, b: 0.1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -10926,6 +11025,8 @@ MonoBehaviour:
   mainMenu: {fileID: 1747425512}
   mainMenuCanvas: {fileID: 1948543943}
   gestureGuide: {fileID: 349866886}
+  menuDistance: 0.8
+  menuHeight: 1
   orchestraRoot: {fileID: 208358415}
   systemMenu: {fileID: 968386209}
   saveManager: {fileID: 1755802628}
@@ -10940,7 +11041,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0.47862, y: 1.01068, z: 0.3}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.8, y: 0.8, z: 0.8}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -11119,7 +11220,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1768820709}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Fill Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11157,7 +11258,7 @@ GameObject:
   - component: {fileID: 1779178430}
   - component: {fileID: 1779178432}
   - component: {fileID: 1779178431}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: SpatialBlendLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11324,7 +11425,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1791777840}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Fill Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11363,7 +11464,7 @@ GameObject:
   - component: {fileID: 1792799983}
   - component: {fileID: 1792799982}
   - component: {fileID: 1792799981}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Gesture Guide
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11411,10 +11512,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 0.3254902, b: 0, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_NormalColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    m_HighlightedColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    m_PressedColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    m_SelectedColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -11459,7 +11560,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.2, g: 0.2, b: 0.2, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -11496,7 +11597,7 @@ GameObject:
   - component: {fileID: 1804375124}
   - component: {fileID: 1804375123}
   - component: {fileID: 1804375122}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Load
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11627,7 +11728,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1806392891}
   - component: {fileID: 1806392892}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: SpatialBlendSlider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11678,7 +11779,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_HighlightedColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
@@ -11717,7 +11818,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1814426899}
   - component: {fileID: 1814426900}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: EqualizerGroup
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11839,7 +11940,7 @@ GameObject:
   - component: {fileID: 1847575284}
   - component: {fileID: 1847575286}
   - component: {fileID: 1847575285}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Reset
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12275,7 +12376,8 @@ GameObject:
   - component: {fileID: 1948543945}
   - component: {fileID: 1948543944}
   - component: {fileID: 1948543948}
-  m_Layer: 5
+  - component: {fileID: 1948543949}
+  m_Layer: 3
   m_Name: MainMenuCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12388,6 +12490,34 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 0
+--- !u!114 &1948543949
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1948543943}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee10491ef6d5d1d49a270cf6b09bdc19, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.VR::OVROverlayCanvas
+  _mipmapMode: 0
+  _dynamicResolution: 1
+  _redrawResolutionThreshold: 2147483647
+  rectTransform: {fileID: 1948543947}
+  maxTextureSize: 2048
+  manualRedraw: 0
+  renderInterval: 1
+  renderIntervalFrameOffset: 0
+  superSample: 0
+  layer: 5
+  opacity: 2
+  shape: 0
+  curveRadius: 1
+  overlapMask: 0
+  compositionMode: 1
+  _overlayEnabled: 1
 --- !u!1 &1953979243
 GameObject:
   m_ObjectHideFlags: 0
@@ -12432,7 +12562,7 @@ GameObject:
   - component: {fileID: 1963314723}
   - component: {fileID: 1963314722}
   - component: {fileID: 1963314721}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: MainMenu
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12743,7 +12873,7 @@ GameObject:
   - component: {fileID: 1986273218}
   - component: {fileID: 1986273217}
   - component: {fileID: 1986273216}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: SettingRow_Pitch
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12835,7 +12965,7 @@ GameObject:
   - component: {fileID: 2012142879}
   - component: {fileID: 2012142881}
   - component: {fileID: 2012142880}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12892,8 +13022,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -12974,7 +13104,7 @@ GameObject:
   - component: {fileID: 2032329822}
   - component: {fileID: 2032329824}
   - component: {fileID: 2032329823}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: ContinueText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13029,8 +13159,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294638335
+  m_fontColor: {r: 1, g: 0.9803922, b: 0.9803922, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -13239,7 +13369,7 @@ GameObject:
   - component: {fileID: 2064964489}
   - component: {fileID: 2064964491}
   - component: {fileID: 2064964490}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: SaveText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13376,7 +13506,7 @@ GameObject:
   - component: {fileID: 2070339938}
   - component: {fileID: 2070339940}
   - component: {fileID: 2070339939}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Title
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13547,13 +13677,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OrbPositionManager
   randomizePositions: 1
-  minDistance: 0.5
-  maxDistance: 1
-  minAngle: -45
-  maxAngle: 45
-  randomAngleOffset: 5
+  forwardDistance: 0.5
+  areaWidth: 2
+  areaDepth: 2
   minHeight: 0.5
   maxHeight: 1
+  minimumSpacing: 0.45
+  maxPlacementAttempts: 50
 --- !u!1 &2096525983
 GameObject:
   m_ObjectHideFlags: 0
@@ -13565,7 +13695,7 @@ GameObject:
   - component: {fileID: 2096525984}
   - component: {fileID: 2096525986}
   - component: {fileID: 2096525985}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13622,8 +13752,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -13704,7 +13834,7 @@ GameObject:
   - component: {fileID: 2098918747}
   - component: {fileID: 2098918749}
   - component: {fileID: 2098918748}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13743,7 +13873,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.1, g: 0.1, b: 0.1, a: 1}
+  m_Color: {r: 0.3, g: 0.3, b: 0.3, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -13779,7 +13909,7 @@ GameObject:
   - component: {fileID: 2099404350}
   - component: {fileID: 2099404352}
   - component: {fileID: 2099404351}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: BackButtonText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14118,7 +14248,7 @@ GameObject:
   - component: {fileID: 2131704625}
   - component: {fileID: 2131704627}
   - component: {fileID: 2131704626}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14157,7 +14287,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.1, g: 0.1, b: 0.1, a: 1}
+  m_Color: {r: 0.3, g: 0.3, b: 0.3, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -14193,5 +14323,6 @@ SceneRoots:
   - {fileID: 2103034199}
   - {fileID: 1925533190}
   - {fileID: 1948543947}
+  - {fileID: 952654269}
   - {fileID: 1755802627}
   - {fileID: 1383576863}

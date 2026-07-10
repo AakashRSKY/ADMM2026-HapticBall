@@ -3,17 +3,18 @@ using UnityEngine;
 public class AudioControlPanelAnimator : MonoBehaviour
 {
     [SerializeField] private float smoothTime = 0.15f;
-    /*[SerializeField] private float followSpeed = 12f;
-    [SerializeField] private float rotationSpeed = 12f;*/
-    /*[SerializeField]
-    private Vector3 panelOffset = new Vector3(-0.8f, 0.4f, -1.75f);*/
+
+    [Header("Panel Placement")]
+    [Header("Panel Placement")]
+    [SerializeField] private Vector3 panelOffset = new Vector3(-0.01f, 0.20f, 0f);
+    [SerializeField] private Vector3 panelRotationOffset = new Vector3(15f, -20f, 0f);
+
+    [SerializeField] private Transform xrCamera;
 
     private Vector3 targetScale;
     private Vector3 scaleVelocity;
 
     private bool visible;
-
-    private Transform followTarget;
 
     private void Awake()
     {
@@ -31,39 +32,48 @@ public class AudioControlPanelAnimator : MonoBehaviour
             desiredScale,
             ref scaleVelocity,
             smoothTime);
-
-        // Follow the assigned target
-        if (visible && followTarget != null)
-        {
-            /*transform.position =
-                followTarget.position +
-                followTarget.TransformDirection(panelOffset);*/
-            
-            /*transform.position =
-                followTarget.position
-                + followTarget.right * -0.80f
-                + followTarget.up * 0.4f
-                + followTarget.forward * -1.75f;*/
-            
-            transform.position = followTarget.position;
-            transform.rotation = followTarget.rotation;
-
-            transform.LookAt(Camera.main.transform);
-            transform.Rotate(0f, 180f, 0f);
-
-            Debug.Log(followTarget.name);
-        }
     }
 
-    public void Show(Transform target)
+    /*public void Show()
     {
-        followTarget = target;
+        transform.position = uiAnchor.position;
+        transform.rotation = uiAnchor.rotation;
+
+        visible = true;
+    }*/
+
+    public void Show(Transform orb)
+    {
+        Vector3 forward = xrCamera.forward;
+        forward.y = 0f;
+        forward.Normalize();
+
+        Vector3 right = Vector3.Cross(Vector3.up, forward);
+
+        Vector3 position =
+            orb.position +
+            right * panelOffset.x +
+            Vector3.up * panelOffset.y +
+            forward * panelOffset.z;
+
+        transform.position = position;
+
+        Vector3 lookDirection =
+            xrCamera.position - transform.position;
+
+        lookDirection.y = 0f;
+
+        transform.rotation = Quaternion.LookRotation(lookDirection);
+
+        // Depending on how your canvas is oriented, you may need:
+        transform.Rotate(0f, 180f, 0f);
+        transform.Rotate(panelRotationOffset);
+
         visible = true;
     }
 
     public void Hide()
     {
         visible = false;
-        followTarget = null;
     }
 }

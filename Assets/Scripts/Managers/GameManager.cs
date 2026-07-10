@@ -7,6 +7,10 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject mainMenuCanvas;
     [SerializeField] private GameObject gestureGuide;
 
+    [Header("Main Menu Position")]
+    [SerializeField] private float menuDistance = 1.0f;
+    [SerializeField] private float menuHeight = 1.4f;
+
     [Header("Scene")]
     [SerializeField] private GameObject orchestraRoot;
 
@@ -21,6 +25,7 @@ public class GameManager : MonoBehaviour
         gestureGuide.SetActive(false);
         orchestraRoot.SetActive(false);
         systemMenu.SetActive(false);
+        PositionMainMenu();
     }
 
     public void StartExperience()
@@ -68,6 +73,10 @@ public class GameManager : MonoBehaviour
         systemMenu.SetActive(false);
         orchestraRoot.SetActive(false);
         gestureGuide.SetActive(false);
+
+        PositionMainMenu();
+
+        mainMenuCanvas.SetActive(true);
         mainMenu.SetActive(true);
     }
 
@@ -80,5 +89,30 @@ public class GameManager : MonoBehaviour
         orchestraRoot.SetActive(true);
 
         saveManager.LoadOrchestra();
+    }
+
+    private void PositionMainMenu()
+    {
+        Transform head = Camera.main.transform;
+
+        Vector3 forward = head.forward;
+        forward.y = 0f;
+        forward.Normalize();
+
+        Vector3 position =
+            head.position +
+            forward * menuDistance;
+
+        position.y = menuHeight;
+
+        mainMenuCanvas.transform.position = position;
+
+        mainMenuCanvas.transform.LookAt(
+            new Vector3(
+                head.position.x,
+                menuHeight,
+                head.position.z));
+
+        mainMenuCanvas.transform.Rotate(0f, 180f, 0f);
     }
 }

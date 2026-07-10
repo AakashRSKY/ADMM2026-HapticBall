@@ -506,7 +506,8 @@ GameObject:
   - component: {fileID: 1672738137966771851}
   - component: {fileID: 5912701326916372202}
   - component: {fileID: 887486355191983748}
-  m_Layer: 5
+  - component: {fileID: 1584920844380716421}
+  m_Layer: 3
   m_Name: NameCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -609,6 +610,34 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 46228c91c08dee74d8529d7fde7388e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BillboardUI
+--- !u!114 &1584920844380716421
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6666906802533743417}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee10491ef6d5d1d49a270cf6b09bdc19, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.VR::OVROverlayCanvas
+  _mipmapMode: 0
+  _dynamicResolution: 1
+  _redrawResolutionThreshold: 2147483647
+  rectTransform: {fileID: 7615260684416140697}
+  maxTextureSize: 2048
+  manualRedraw: 0
+  renderInterval: 1
+  renderIntervalFrameOffset: 0
+  superSample: 0
+  layer: 5
+  opacity: 2
+  shape: 0
+  curveRadius: 1
+  overlapMask: 0
+  compositionMode: 1
+  _overlayEnabled: 1
 --- !u!1 &6703164519028592457
 GameObject:
   m_ObjectHideFlags: 0
@@ -737,7 +766,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1412831144452897491
 Transform:
   m_ObjectHideFlags: 0
@@ -798,10 +827,7 @@ MonoBehaviour:
     _unselectMode: 0
   _movementProvider: {fileID: 0}
   _handAligment: 0
-  _handGrabPoses:
-  - {fileID: 5692029860962519572}
-  - {fileID: 8438613835860580247}
-  - {fileID: 9183498336952114140}
+  _handGrabPoses: []
 --- !u!1 &7011591549811866954
 GameObject:
   m_ObjectHideFlags: 0
@@ -1117,7 +1143,7 @@ GameObject:
   - component: {fileID: 8309781060368222328}
   - component: {fileID: 1789162577955974517}
   - component: {fileID: 4747075652076455915}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: NameLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1171,7 +1197,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: dfdfsdf
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: e73a58f6e2794ae7b1b7e50b7fb811b0, type: 2}
@@ -1932,7 +1958,6 @@ MonoBehaviour:
   shellRenderer: {fileID: 162721479297454756}
   glowRenderer: {fileID: 7409706807503227192}
   sourceData: {fileID: 0}
-  panelAnchor: {fileID: 4765762397013499676}
   nameCanvas: {fileID: 0}
   nameLabel: {fileID: 0}
   audioManager: {fileID: 0}

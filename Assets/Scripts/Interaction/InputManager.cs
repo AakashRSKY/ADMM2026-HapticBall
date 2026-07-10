@@ -4,8 +4,6 @@ public class InputManager : MonoBehaviour
 {
     public static InputManager Instance;
 
-    [SerializeField] private Transform grabPoint;
-
     private AudioSphereManager currentTarget;
 
     private void Awake()
@@ -47,7 +45,7 @@ public class InputManager : MonoBehaviour
         // Grab with G
         if (currentTarget != null && Input.GetKeyDown(KeyCode.G))
         {
-            currentTarget.Grab(grabPoint);
+            currentTarget.Grab();
         }
 
         // Release with R

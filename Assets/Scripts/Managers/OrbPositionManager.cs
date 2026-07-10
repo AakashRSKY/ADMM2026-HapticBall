@@ -7,16 +7,23 @@ public class OrbPositionManager : MonoBehaviour
     [SerializeField] private bool randomizePositions = false;
 
     [Header("Spawn Area")]
-    [SerializeField] private float minDistance = 1.5f;
-    [SerializeField] private float maxDistance = 2.5f;
 
-    [SerializeField] private float minAngle = -45f;
-    [SerializeField] private float maxAngle = 45f;
+    // Distance from the user to the center of the spawn area
+    [SerializeField] private float forwardDistance = 2.0f;
 
-    [SerializeField] private float randomAngleOffset = 6f;
+    // Size of the rectangular spawn area
+    [SerializeField] private float areaWidth = 2.0f;
+    [SerializeField] private float areaDepth = 2.0f;
 
+    // Comfortable grabbing height
     [SerializeField] private float minHeight = 1.2f;
-    [SerializeField] private float maxHeight = 1.8f;
+    [SerializeField] private float maxHeight = 1.6f;
+
+    // Prevent overlapping
+    [SerializeField] private float minimumSpacing = 0.45f;
+
+    // Number of attempts to find a valid position
+    [SerializeField] private int maxPlacementAttempts = 50;
 
     public void RandomizeOrbPositions()
     {
@@ -24,58 +31,54 @@ public class OrbPositionManager : MonoBehaviour
 
         int count = orbs.Length;
 
-        // Create evenly spaced angle slots
-        List<float> angleSlots = new List<float>();
-
-        if (count == 1)
-        {
-            angleSlots.Add(0f);
-        }
-        else
-        {
-            float step = (maxAngle - minAngle) / (count - 1);
-
-            for (int i = 0; i < count; i++)
-            {
-                angleSlots.Add(minAngle + step * i);
-            }
-        }
-
-        // Shuffle slots
-        for (int i = 0; i < angleSlots.Count; i++)
-        {
-            int randomIndex = Random.Range(i, angleSlots.Count);
-
-            (angleSlots[i], angleSlots[randomIndex]) =
-                (angleSlots[randomIndex], angleSlots[i]);
-        }
-
         Transform cameraTransform = Camera.main.transform;
 
-        for (int i = 0; i < count; i++)
+        // Center of the spawn area
+        Vector3 spawnCenter =
+            cameraTransform.position +
+            cameraTransform.forward * forwardDistance;
+
+        List<Vector3> usedPositions = new();
+
+        foreach (AudioSphereManager orb in orbs)
         {
-            float angle =
-                angleSlots[i] +
-                Random.Range(-randomAngleOffset, randomAngleOffset);
+            Vector3 position = Vector3.zero;
+            bool validPosition = false;
 
-            float distance = Random.Range(minDistance, maxDistance);
-            float height = Random.Range(minHeight, maxHeight);
+            for (int attempt = 0; attempt < maxPlacementAttempts; attempt++)
+            {
+                float x = Random.Range(-areaWidth / 2f, areaWidth / 2f);
+                float z = Random.Range(0f, areaDepth);
+                float y = Random.Range(minHeight, maxHeight);
 
-            float radians = angle * Mathf.Deg2Rad;
+                position =
+                    spawnCenter +
+                    cameraTransform.right * x +
+                    cameraTransform.forward * z;
 
-            Vector3 direction =
-                cameraTransform.forward * Mathf.Cos(radians) +
-                cameraTransform.right * Mathf.Sin(radians);
+                position.y = y;
 
-            Vector3 position =
-                cameraTransform.position +
-                direction * distance;
+                validPosition = true;
 
-            position.y = height;
+                foreach (Vector3 used in usedPositions)
+                {
+                    if (Vector3.Distance(position, used) < minimumSpacing)
+                    {
+                        validPosition = false;
+                        break;
+                    }
+                }
 
-            orbs[i].transform.position = position;
-            Debug.Log($"{orbs[i].name} | ID={orbs[i].GetInstanceID()} | Pos={orbs[i].transform.position}");
-            orbs[i].SetHomePosition(position);
+                if (validPosition)
+                    break;
+            }
+
+            usedPositions.Add(position);
+
+            orb.transform.position = position;
+            orb.SetHomePosition(position);
+
+            Debug.Log($"{orb.name} spawned at {position}");
         }
     }
 }
