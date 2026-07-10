@@ -1195,10 +1195,10 @@ RectTransform:
   - {fileID: 950484897}
   m_Father: {fileID: 952654269}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: -442, y: -64}
+  m_SizeDelta: {x: 250, y: 380}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &146035030
 MonoBehaviour:
@@ -2402,7 +2402,7 @@ GameObject:
   - component: {fileID: 362317804}
   - component: {fileID: 362317803}
   m_Layer: 3
-  m_Name: Background
+  m_Name: AudioControlPanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6491,10 +6491,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 146035029}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: -124, y: 0}
+  m_SizeDelta: {x: 250, y: 380}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &950484898
 MonoBehaviour:
@@ -6522,7 +6522,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _position: {x: 0, y: 0, z: 0}
-  _size: {x: 115.7, y: 61.1, z: 0.01}
+  _size: {x: 250, y: 380, z: 0.01}
 --- !u!114 &950484900
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6568,8 +6568,9 @@ GameObject:
   - component: {fileID: 952654265}
   - component: {fileID: 952654264}
   - component: {fileID: 952654270}
+  - component: {fileID: 952654271}
   m_Layer: 3
-  m_Name: AudioControlPanel
+  m_Name: AudioControlCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6588,7 +6589,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioControlPanelAnimator
   smoothTime: 0.12
-  panelOffset: {x: -0.01, y: 0.2, z: 0}
+  panelOffset: {x: 0, y: 0.2, z: 0}
   panelRotationOffset: {x: 15, y: -20, z: 0}
   xrCamera: {fileID: 936276323}
 --- !u!114 &952654264
@@ -6713,7 +6714,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 952654262}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ee10491ef6d5d1d49a270cf6b09bdc19, type: 3}
   m_Name: 
@@ -6734,6 +6735,27 @@ MonoBehaviour:
   overlapMask: 0
   compositionMode: 1
   _overlayEnabled: 1
+--- !u!65 &952654271
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 952654262}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 250, y: 380, z: 1}
+  m_Center: {x: -385, y: -64, z: 0}
 --- !u!1 &968386209
 GameObject:
   m_ObjectHideFlags: 0
