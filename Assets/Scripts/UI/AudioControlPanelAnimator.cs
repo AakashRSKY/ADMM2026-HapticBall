@@ -8,6 +8,7 @@ public class AudioControlPanelAnimator : MonoBehaviour
     [Header("Panel Placement")]
     [SerializeField] private Vector3 panelOffset = new Vector3(-0.01f, 0.20f, 0f);
     [SerializeField] private Vector3 panelRotationOffset = new Vector3(15f, -20f, 0f);
+    [SerializeField] private float panelHeightOffset = -0.15f;
 
     [SerializeField] private Transform xrCamera;
 
@@ -34,14 +35,6 @@ public class AudioControlPanelAnimator : MonoBehaviour
             smoothTime);
     }
 
-    /*public void Show()
-    {
-        transform.position = uiAnchor.position;
-        transform.rotation = uiAnchor.rotation;
-
-        visible = true;
-    }*/
-
     public void Show(Transform orb)
     {
         Vector3 forward = xrCamera.forward;
@@ -55,12 +48,14 @@ public class AudioControlPanelAnimator : MonoBehaviour
             right * panelOffset.x +
             Vector3.up * panelOffset.y +
             forward * panelOffset.z;
+        
+        // Keep panel at a comfortable height
+        position.y = xrCamera.position.y + panelHeightOffset;
 
         transform.position = position;
 
         Vector3 lookDirection =
             xrCamera.position - transform.position;
-
         lookDirection.y = 0f;
 
         transform.rotation = Quaternion.LookRotation(lookDirection);
