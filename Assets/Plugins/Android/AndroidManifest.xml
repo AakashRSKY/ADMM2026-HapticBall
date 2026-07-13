@@ -24,4 +24,23 @@
   <uses-feature android:name="oculus.software.eye_tracking" android:required="true" />
   <uses-permission android:name="com.oculus.permission.EYE_TRACKING" />
   <uses-permission android:name="com.oculus.permission.USE_SCENE" />
+
+  <!-- ===== BLE additions below — everything above this line is your original file, untouched ===== -->
+
+  <!-- Legacy permissions (already declared by the BLE plugin, harmless to repeat) -->
+  <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+  <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+
+  <!-- Android 12+ (API 31+) required permissions — missing from the plugin's own manifest -->
+  <!-- neverForLocation: we only use BLE to connect to a known device by name/service UUID,
+       not to derive physical location, so we can omit needing ACCESS_FINE_LOCATION too -->
+  <uses-permission android:name="android.permission.BLUETOOTH_SCAN"
+                    android:usesPermissionFlags="neverForLocation"
+                    tools:targetApi="31" />
+  <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"
+                    tools:targetApi="31" />
+
+  <!-- Declares the app uses BLE hardware, but does not strictly require it -->
+  <uses-feature android:name="android.hardware.bluetooth_le" android:required="true" />
+
 </manifest>

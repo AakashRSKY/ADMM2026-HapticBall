@@ -52,7 +52,7 @@ public class GameManager : MonoBehaviour
         mainMenu.SetActive(true);
     }
 
-    private void Update()
+    /*private void Update()
     {
         if (!orchestraRoot.activeSelf)
             return;
@@ -61,7 +61,7 @@ public class GameManager : MonoBehaviour
         {
             systemMenu.SetActive(!systemMenu.activeSelf);
         }
-    }
+    }*/
 
     public void Resume()
     {
