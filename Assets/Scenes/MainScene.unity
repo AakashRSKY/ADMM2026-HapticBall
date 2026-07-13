@@ -4801,10 +4801,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af8b72dbe01d12340a5b5ac130b85c0f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HapticBLEManager
-  targetDeviceName: HapticBallESP32
-  deviceAddress: 
+  deviceName: HapticBallESP32
+  targetDeviceAddress: 90:E5:B1:AE:E6:59
   serviceUUID: 12345678-1234-1234-1234-1234567890AB
   characteristicUUID: 87654321-4321-4321-4321-BA0987654321
+  sendInterval: 0.02
+  isConnected: 0
+  isConnecting: 0
 --- !u!4 &648593676
 Transform:
   m_ObjectHideFlags: 0
@@ -5389,10 +5392,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af8b72dbe01d12340a5b5ac130b85c0f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BLEManager
-  targetDeviceName: ESP32
-  deviceAddress: 
+  deviceName: HapticBallESP32
+  targetDeviceAddress: 90:E5:B1:AE:E6:59
   serviceUUID: 
   characteristicUUID: 
+  sendInterval: 0.02
+  isConnected: 0
+  isConnecting: 0
 --- !u!114 &735694686
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13753,11 +13759,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OrbPositionManager
   randomizePositions: 1
   forwardDistance: 0.5
-  areaWidth: 3
-  areaDepth: 3
+  areaWidth: 1
+  areaDepth: 1
   minHeight: 0.5
   maxHeight: 1
-  minimumSpacing: 0.45
+  minimumSpacing: 0.2
   maxPlacementAttempts: 50
 --- !u!1 &2096525983
 GameObject:

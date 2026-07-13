@@ -138,6 +138,12 @@ public class AudioSphereManager : MonoBehaviour
             return;
 
         ChangeState(InteractionState.Grabbed);
+        if (HapticBLEManager.Instance != null)
+        {
+            Debug.Log("GRAB");
+            HapticBLEManager.Instance.SendGrabPulse();
+        }
+
         interactionManager.SetCurrentGrabbedOrb(this);
         audioManager.SelectSource(sourceData);
 
@@ -159,6 +165,12 @@ public class AudioSphereManager : MonoBehaviour
         nameCanvas.SetActive(false);
 
         ChangeState(InteractionState.Idle);
+
+        if (HapticBLEManager.Instance != null)
+        {
+            Debug.Log("RELEASE");
+            HapticBLEManager.Instance.SendReleasePulse();
+        }
 
         if (panelAnimator != null)
         {

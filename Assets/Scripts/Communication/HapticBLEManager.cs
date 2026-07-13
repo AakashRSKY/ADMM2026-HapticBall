@@ -84,7 +84,7 @@ public class HapticBLEManager : MonoBehaviour
 
     private void Update()
     {
-        if (isConnected)
+        /*if (isConnected)
         {
             float value = (Mathf.Sin(Time.time * 2f) + 1f) * 0.5f;
 
@@ -107,7 +107,7 @@ public class HapticBLEManager : MonoBehaviour
         {
             _sendTimer = 0f;
             SendCurrentAmplitudes();
-        }
+        }*/
     }
 
     // ===========================================================
@@ -241,5 +241,51 @@ public class HapticBLEManager : MonoBehaviour
         _connectCommand?.Disconnect();
 
         isConnected = false;
+    }
+
+    public void SendGrabPulse()
+    {
+        if (!isConnected)
+            return;
+
+        byte[] packet = new byte[]
+        {
+            0x01,   // Grab command
+            255     // Full strength
+        };
+
+        WriteToCharacteristic write =
+            new WriteToCharacteristic(
+                _connectedDeviceUuid,
+                serviceUUID,
+                characteristicUUID,
+                packet,
+                customGatt: true);
+
+        Debug.Log("SEND GRAB");
+        BleManager.Instance.QueueCommand(write);
+    }
+
+    public void SendReleasePulse()
+    {
+        if (!isConnected)
+            return;
+
+        byte[] packet = new byte[]
+        {
+            0x02,   // Release command
+            255
+        };
+
+        WriteToCharacteristic write =
+            new WriteToCharacteristic(
+                _connectedDeviceUuid,
+                serviceUUID,
+                characteristicUUID,
+                packet,
+                customGatt: true);
+
+        Debug.Log("SEND RELEASE");
+        BleManager.Instance.QueueCommand(write);
     }
 }
