@@ -1961,6 +1961,8 @@ MonoBehaviour:
   nameCanvas: {fileID: 0}
   nameLabel: {fileID: 0}
   audioManager: {fileID: 0}
+  hapticGain: 20
+  hapticSampleSize: 256
   idleScaleMultiplier: 2
   scaleSmoothSpeed: 8
   panelAnimator: {fileID: 0}

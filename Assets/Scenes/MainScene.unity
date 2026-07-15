@@ -6389,6 +6389,7 @@ GameObject:
   - component: {fileID: 936276325}
   - component: {fileID: 936276324}
   - component: {fileID: 936276326}
+  - component: {fileID: 936276327}
   m_Layer: 0
   m_Name: CenterEyeAnchor
   m_TagString: MainCamera
@@ -6515,6 +6516,21 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &936276327
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 936276322}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7073022c2d982e24fae64ec73fd0a626, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TotalMusicHapticDriver
+  sensitivity: 15
+  threshold: 0.01
+  smoothing: 15
 --- !u!1 &950484896
 GameObject:
   m_ObjectHideFlags: 0
@@ -6648,7 +6664,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioControlPanelAnimator
   smoothTime: 0.12
   panelOffset: {x: 0, y: 0.2, z: 0}
-  panelRotationOffset: {x: 15, y: -20, z: 0}
+  panelRotationOffset: {x: 15, y: -45, z: 0}
   panelHeightOffset: -0.15
   xrCamera: {fileID: 936276323}
 --- !u!114 &952654264
@@ -13759,11 +13775,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OrbPositionManager
   randomizePositions: 1
   forwardDistance: 0.5
-  areaWidth: 1
-  areaDepth: 1
+  areaWidth: 2
+  areaDepth: 2
   minHeight: 0.5
   maxHeight: 1
-  minimumSpacing: 0.2
+  minimumSpacing: 0.45
   maxPlacementAttempts: 50
 --- !u!1 &2096525983
 GameObject:

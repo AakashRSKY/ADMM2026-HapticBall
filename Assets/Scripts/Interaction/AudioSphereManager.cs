@@ -16,6 +16,11 @@ public class AudioSphereManager : MonoBehaviour
     
     [Header("Managers")]
     [SerializeField] private AudioManager audioManager;
+    [Header("Haptic Audio Reactivity")]
+    [SerializeField] private float hapticGain = 4f;
+    [SerializeField] private int hapticSampleSize = 256; // must be power of 2
+
+    private float[] _hapticSamples;
 
     private AudioSphereVisuals visuals;
     private InteractionManager interactionManager;
@@ -44,6 +49,7 @@ public class AudioSphereManager : MonoBehaviour
 
         if (rb != null)
             rb.useGravity = false; // orbs shouldn't fall under gravity
+        _hapticSamples = new float[hapticSampleSize];
     }
 
     private void Start()
@@ -70,6 +76,25 @@ public class AudioSphereManager : MonoBehaviour
             transform.localScale,
             targetScale,
             Time.deltaTime * scaleSmoothSpeed);
+        
+        // Drive music haptics while this orb is held
+        if (currentState == InteractionState.Grabbed
+            && sourceData != null
+            && sourceData.audioSource != null
+            && sourceData.audioSource.isPlaying
+            && HapticBLEManager.Instance != null)
+        {
+            sourceData.audioSource.GetOutputData(_hapticSamples, 0);
+
+            float sum = 0f;
+            for (int i = 0; i < _hapticSamples.Length; i++)
+                sum += _hapticSamples[i] * _hapticSamples[i];
+
+            float rms = Mathf.Sqrt(sum / _hapticSamples.Length);
+            float amplitude01 = Mathf.Clamp01(rms * hapticGain);
+
+            HapticBLEManager.Instance.SetAllAmplitudes(amplitude01);
+        }
     }
 
     public void ReturnHome()
