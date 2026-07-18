@@ -52,17 +52,6 @@ public class GameManager : MonoBehaviour
         mainMenu.SetActive(true);
     }
 
-    /*private void Update()
-    {
-        if (!orchestraRoot.activeSelf)
-            return;
-
-        if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            systemMenu.SetActive(!systemMenu.activeSelf);
-        }
-    }*/
-
     public void Resume()
     {
         systemMenu.SetActive(false);

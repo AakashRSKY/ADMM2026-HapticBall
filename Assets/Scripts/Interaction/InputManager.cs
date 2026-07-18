@@ -13,10 +13,7 @@ public class InputManager : MonoBehaviour
             Destroy(gameObject);
             return;
         }
-
         Instance = this;
-
-        Debug.Log("InputManager initialized.");
     }
 
     private void Update()

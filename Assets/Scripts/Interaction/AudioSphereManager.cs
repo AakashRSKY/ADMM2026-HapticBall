@@ -54,9 +54,6 @@ public class AudioSphereManager : MonoBehaviour
 
     private void Start()
     {
-       // originalPosition = transform.position;
-        //originalRotation = transform.rotation;
-
         originalScale = transform.localScale;
 
         transform.localScale = originalScale * idleScaleMultiplier;
@@ -99,8 +96,6 @@ public class AudioSphereManager : MonoBehaviour
 
     public void ReturnHome()
     {
-        //returningHome = true;
-
         if (rb != null)
             rb.isKinematic = true;
 
@@ -133,8 +128,6 @@ public class AudioSphereManager : MonoBehaviour
         {
             visuals.SetState(currentState);
         }
-
-        Debug.Log($"State changed to {currentState}");
     }
 
     public void SetTargeted(bool targeted)

@@ -77,8 +77,6 @@ public class OrbPositionManager : MonoBehaviour
 
             orb.transform.position = position;
             orb.SetHomePosition(position);
-
-            Debug.Log($"{orb.name} spawned at {position}");
         }
     }
 }

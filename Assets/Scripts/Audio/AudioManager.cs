@@ -14,9 +14,9 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private Button bassButton;
     [SerializeField] private Button midButton;
     [SerializeField] private Button trebleButton;
+
     private readonly Color eqOnColor = Color.cyan;
     private readonly Color eqOffColor = Color.white;
-
     private readonly Color eqOnTextColor = Color.white;
     private readonly Color eqOffTextColor = Color.black;
 
@@ -79,38 +79,21 @@ public class AudioManager : MonoBehaviour
 
         UpdateEQButton(muteButton, currentSource.isMuted);
         UpdateEQButton(soloButton, currentSource.isSolo);
-
-        Debug.Log("Selected: " + currentSource.deviceName);
     }
-
-    /*public void SelectSource(AudioSourceData source)
-    {
-        Debug.Log("ENTERED SelectSource");
-
-        currentSource = source;
-
-        Debug.Log(currentSource.deviceName);
-    }*/
 
     public void SetVolume(float value)
     {
-        Debug.Log("SetVolume called");
-
         if (currentSource == null)
         {
-            Debug.LogError("CurrentSource is NULL");
             return;
         }
 
-        Debug.Log("Current Source = " + currentSource.deviceName);
         currentSource.volume = value;
 
         if (currentSource.audioSource != null)
         {
             currentSource.audioSource.volume = value;
         }
-
-        Debug.Log($"Volume = {value:F2}");
     }
 
     public void SetPitch(float value)
@@ -124,8 +107,6 @@ public class AudioManager : MonoBehaviour
         {
             currentSource.audioSource.pitch = value;
         }
-
-        Debug.Log($"Pitch = {value:F2}");
     }
 
     public void SetStereoPan(float value)
@@ -139,8 +120,6 @@ public class AudioManager : MonoBehaviour
         {
             currentSource.audioSource.panStereo = value;
         }
-
-        Debug.Log($"Stereo Pan = {value:F2}");
     }
 
     public void SetSpatialBlend(float value)
@@ -154,8 +133,6 @@ public class AudioManager : MonoBehaviour
         {
             currentSource.audioSource.spatialBlend = value;
         }
-
-        Debug.Log($"Spatial Blend = {value:F2}");
     }
 
     public void ToggleBass()
@@ -164,8 +141,6 @@ public class AudioManager : MonoBehaviour
         masterMixer.SetFloat("BassGain", currentSource.bassEnabled ? 2.0f : 1.0f);
 
         UpdateEQButton(bassButton, currentSource.bassEnabled);
-
-        Debug.Log($"Bass {(currentSource.bassEnabled ? "ON" : "OFF")}");
     }
 
     public void ToggleMid()
@@ -174,8 +149,6 @@ public class AudioManager : MonoBehaviour
         masterMixer.SetFloat("MidGain", currentSource.midEnabled ? 2.0f : 1.0f);
 
         UpdateEQButton(midButton, currentSource.midEnabled);
-
-        Debug.Log($"Mid {(currentSource.midEnabled ? "ON" : "OFF")}");
     }
 
     public void ToggleTreble()
@@ -184,8 +157,6 @@ public class AudioManager : MonoBehaviour
         masterMixer.SetFloat("TrebleGain", currentSource.trebleEnabled ? 2.0f : 1.0f);
 
         UpdateEQButton(trebleButton, currentSource.trebleEnabled);
-
-        Debug.Log($"Treble {(currentSource.trebleEnabled ? "ON" : "OFF")}");
     }
 
     private void UpdateEQButton(Button button, bool enabled)
@@ -224,7 +195,6 @@ public class AudioManager : MonoBehaviour
     {
         bool anySolo = false;
 
-        // Check if any instrument is soloed
         foreach (AudioSourceData source in allSources)
         {
             if (source.isSolo)

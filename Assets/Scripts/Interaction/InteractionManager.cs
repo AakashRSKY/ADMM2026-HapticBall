@@ -15,10 +15,7 @@ public class InteractionManager : MonoBehaviour
             Destroy(gameObject);
             return;
         }
-
         Instance = this;
-
-        Debug.Log("InteractionManager initialized.");
     }
 
     public void SetCurrentGrabbedOrb(AudioSphereManager orb)
@@ -28,7 +25,6 @@ public class InteractionManager : MonoBehaviour
         {
             currentGrabbedOrb.ReturnHome();
         }
-
         currentGrabbedOrb = orb;
     }
 }

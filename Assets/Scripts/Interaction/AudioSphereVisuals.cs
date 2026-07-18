@@ -37,44 +37,31 @@ public class AudioSphereVisuals : MonoBehaviour
         switch (state)
         {
             case InteractionState.Idle:
-
                 stateRotationMultiplier = 60f;
-
                 if (orbAnimator != null)
                     orbAnimator.SetSpeedMultiplier(60f);
-
                 break;
 
             case InteractionState.Targeted:
-
                 stateRotationMultiplier = 2f;
-
                 if (orbAnimator != null)
                     orbAnimator.SetSpeedMultiplier(2f);
-
                 break;
 
             case InteractionState.Grabbed:
-
                 stateRotationMultiplier = 0.05f;
-
                 if (orbAnimator != null)
                     orbAnimator.SetSpeedMultiplier(0.05f);
-
                 break;
 
             case InteractionState.ForceFeedback:
-
                 if (orbAnimator != null)
                     orbAnimator.SetSpeedMultiplier(0.05f);
-
                 break;
 
             case InteractionState.Releasing:
-
                 if (orbAnimator != null)
                     orbAnimator.SetSpeedMultiplier(2f);
-
                 break;
         }
     }
